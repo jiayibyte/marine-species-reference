@@ -1,0 +1,3379 @@
+{
+  "schemaVersion": "6.2.0",
+  "license": "MIT",
+  "source": "https://chillreef.com/methodology/",
+  "updatedAt": "2026-11-28",
+  "totalCount": 180,
+  "speciesCount": 120,
+  "coralsCount": 60,
+  "ecoCounts": {
+    "real_reef": 110,
+    "ocean_wonder": 10,
+    "living_corals": 54,
+    "wonder_corals": 6
+  },
+  "species": [
+    {
+      "id": "ocl_classic",
+      "prefix": "OCL",
+      "name": "Classic Orange Ocellaris",
+      "scientificName": "Amphiprion ocellaris",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Widely aquacultured captive-bred starter marine species."
+    },
+    {
+      "id": "trb_snail",
+      "prefix": "TRB",
+      "name": "Mexican Turbo Snail",
+      "scientificName": "Turbo fluctuosus",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 10,
+      "minTankLiters": 38,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        22,
+        26
+      ],
+      "conservationNote": "Essential reef clean-up crew grazer for film and hair algae."
+    },
+    {
+      "id": "csh_shrimp",
+      "prefix": "CSH",
+      "name": "Scarlet Skunk Cleaner Shrimp",
+      "scientificName": "Lysmata amboinensis",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 10,
+      "minTankLiters": 38,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Sets up natural cleaning stations and reduces fish stress."
+    },
+    {
+      "id": "psh_shrimp",
+      "prefix": "PSH",
+      "name": "Peppermint Shrimp",
+      "scientificName": "Lysmata wurdemanni",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 10,
+      "minTankLiters": 38,
+      "reefSafe": "with_caution",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        23,
+        26
+      ],
+      "conservationNote": "Famous biological helper against nuisance glass anemones."
+    },
+    {
+      "id": "hrm_crab",
+      "prefix": "HRM",
+      "name": "Blue-Legged Hermit Crab",
+      "scientificName": "Clibanarius tricolor",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 5,
+      "minTankLiters": 19,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        27
+      ],
+      "conservationNote": "Scavenges leftover food and swaps into spare shells as it grows."
+    },
+    {
+      "id": "sts_star",
+      "prefix": "STS",
+      "name": "Sand-Sifting Sea Star",
+      "scientificName": "Astropecten polyacanthus",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 40,
+      "minTankLiters": 151,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.025,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Aerates mature reef sandbeds to keep substrate sparkling clean."
+    },
+    {
+      "id": "aky_oyster",
+      "prefix": "AKY",
+      "name": "Akoya Pearl Oyster",
+      "scientificName": "Pinctada fucata",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        22,
+        26
+      ],
+      "conservationNote": "Filter-feeding marine bivalve prized for lustrous nacre."
+    },
+    {
+      "id": "fir_goby",
+      "prefix": "FIR",
+      "name": "Purple Firefish",
+      "scientificName": "Nemateleotris decora",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 10,
+      "minTankLiters": 38,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Ideal peaceful nano-reef centerpiece that hovers gracefully in open water."
+    },
+    {
+      "id": "chr_chromis",
+      "prefix": "CHR",
+      "name": "Blue-Green Reef Chromis",
+      "scientificName": "Chromis viridis",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 20,
+      "minTankLiters": 76,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        27
+      ],
+      "conservationNote": "Shimmering peaceful schooling damselfish for bright reef shimmer."
+    },
+    {
+      "id": "crd_cardinal",
+      "prefix": "CRD",
+      "name": "Banggai Cardinalfish",
+      "scientificName": "Pterapogon kauderni",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Endangered in the wild—always choose sustainable captive-bred fish."
+    },
+    {
+      "id": "gob_watchman",
+      "prefix": "GOB",
+      "name": "Yellow Watchman Goby",
+      "scientificName": "Cryptocentrus cinctus",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 10,
+      "minTankLiters": 38,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Beloved nano reef bottom-dweller with expressive blue-speckled cheeks."
+    },
+    {
+      "id": "ocl_black_darwin",
+      "prefix": "OCL-BLK",
+      "name": "Jet Black Darwin Ocellaris",
+      "scientificName": "Amphiprion ocellaris",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Natural melanistic Australian variant with jet-black body and bright orange nose."
+    },
+    {
+      "id": "rbt_tang",
+      "prefix": "RBT",
+      "name": "Regal Blue Tang",
+      "scientificName": "Paracanthurus hepatus",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 180,
+      "minTankLiters": 681,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Active open-water swimmer requiring large mature tanks (unlocked at Lv.3+)."
+    },
+    {
+      "id": "ytn_tang",
+      "prefix": "YTN",
+      "name": "Yellow Tang",
+      "scientificName": "Zebrasoma flavescens",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 100,
+      "minTankLiters": 378,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Captive-bred Hawaiian icon prized for vigorous reef algae grazing."
+    },
+    {
+      "id": "ptn_tang",
+      "prefix": "PTN",
+      "name": "Purple Tang",
+      "scientificName": "Zebrasoma xanthurum",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 125,
+      "minTankLiters": 473,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Red Sea tang with royal violet velvet flanks and bright yellow tail."
+    },
+    {
+      "id": "puf_puffer",
+      "prefix": "PUF",
+      "name": "Porcupine Puffer",
+      "scientificName": "Diodon holocanthus",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 150,
+      "minTankLiters": 568,
+      "reefSafe": "with_caution",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Puppy-like interactive swimmer; in real reefs may nip ornamental shrimp."
+    },
+    {
+      "id": "box_cowfish",
+      "prefix": "BOX",
+      "name": "Yellow Polka-Dot Boxfish",
+      "scientificName": "Ostracion cubicus",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 120,
+      "minTankLiters": 454,
+      "reefSafe": "with_caution",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Juveniles resemble cheerful yellow polka-dot cubes hovering over rockwork."
+    },
+    {
+      "id": "roy_gramma",
+      "prefix": "ROY",
+      "name": "Royal Gramma Basslet",
+      "scientificName": "Gramma loreto",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 20,
+      "minTankLiters": 76,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Striking magenta-to-gold gradient reef jewel suited to nano tanks."
+    },
+    {
+      "id": "bln_midas",
+      "prefix": "BLN",
+      "name": "Midas Blenny",
+      "scientificName": "Ecsenius midas",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 30,
+      "minTankLiters": 114,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Perches inside rock crevices and swims with an undulating golden glide."
+    },
+    {
+      "id": "drg_ruby",
+      "prefix": "DRG",
+      "name": "Ruby Red Dragonet",
+      "scientificName": "Synchiropus sycorax",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 30,
+      "minTankLiters": 114,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Peaceful pod-forager thriving in mature reefs with thriving refugiums."
+    },
+    {
+      "id": "fsh_hawkfish",
+      "prefix": "FSH",
+      "name": "Longnose Hawkfish",
+      "scientificName": "Oxycirrhites typus",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 30,
+      "minTankLiters": 114,
+      "reefSafe": "with_caution",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Iconic red-and-white tartan plaid fish that perches proudly atop corals."
+    },
+    {
+      "id": "jly_moon",
+      "prefix": "JLY",
+      "name": "Luminous Moon Jellyfish",
+      "scientificName": "Aurelia aurita",
+      "ecoZone": "ocean_wonder",
+      "rarity": "rare",
+      "minTankGallonsUS": 40,
+      "minTankLiters": 151,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        16,
+        22
+      ],
+      "conservationNote": "Ocean Sanctuary Wonder: real moon jellies require specialized kreisel flow tanks."
+    },
+    {
+      "id": "lsh_leafsheep",
+      "prefix": "LSH",
+      "name": "Leaf Sheep Sea Slug",
+      "scientificName": "Costasiella kuroshimae",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        23,
+        26
+      ],
+      "conservationNote": "Photosynthetic sacoglossan slug famous for its leafy solar-powered cerata."
+    },
+    {
+      "id": "urc_tuxedo",
+      "prefix": "URC",
+      "name": "Blue Tuxedo Urchin",
+      "scientificName": "Mespilia globulus",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 20,
+      "minTankLiters": 76,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Reef-safe algae grazer that adorably carries small shells like hats."
+    },
+    {
+      "id": "max_clam",
+      "prefix": "MAX",
+      "name": "Aurora Maxima Clam",
+      "scientificName": "Tridacna maxima",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 30,
+      "minTankLiters": 114,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.025,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Aquacultured giant reef clam with iridescent photosynthetic blue-gold mantle."
+    },
+    {
+      "id": "fla_angel",
+      "prefix": "FLA",
+      "name": "Flame Angelfish",
+      "scientificName": "Centropyge loriculus",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 55,
+      "minTankLiters": 208,
+      "reefSafe": "with_caution",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Radiant crimson-orange dwarf angel framed with electric cobalt fin edges."
+    },
+    {
+      "id": "man_dragonet",
+      "prefix": "MAN",
+      "name": "Mandarin Dragonet",
+      "scientificName": "Synchiropus splendidus",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 30,
+      "minTankLiters": 114,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "One of only two known vertebrates producing true cellular blue pigment."
+    },
+    {
+      "id": "sea_horse",
+      "prefix": "SEA",
+      "name": "Golden Lined Seahorse",
+      "scientificName": "Hippocampus erectus",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 30,
+      "minTankLiters": 114,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.025
+      ],
+      "tempRangeC": [
+        22,
+        24
+      ],
+      "conservationNote": "Captive-bred gentle hitcher preferring calm currents and macroalgae."
+    },
+    {
+      "id": "idl_moorish",
+      "prefix": "IDL",
+      "name": "Moorish Idol",
+      "scientificName": "Zanclus cornutus",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 125,
+      "minTankLiters": 473,
+      "reefSafe": "with_caution",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Iconic trailing dorsal streamer; notoriously delicate in home aquariums."
+    },
+    {
+      "id": "emp_angel",
+      "prefix": "EMP",
+      "name": "Emperor Angelfish",
+      "scientificName": "Pomacanthus imperator",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 220,
+      "minTankLiters": 833,
+      "reefSafe": "with_caution",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Transforms dramatically from concentric sapphire rings to gold-striped royalty."
+    },
+    {
+      "id": "ant_anthias",
+      "prefix": "ANT",
+      "name": "Squarespot Anthias",
+      "scientificName": "Pseudanthias pleurotaenia",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 75,
+      "minTankLiters": 284,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Dazzling orchid-magenta open-water swimmer with luminous flank patch."
+    },
+    {
+      "id": "clm_ribbon_eel",
+      "prefix": "CLM",
+      "name": "Blue Ribbon Eel",
+      "scientificName": "Rhinomuraena quaesita",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 100,
+      "minTankLiters": 378,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Slender sapphire moray undulating like silk through live-rock burrows."
+    },
+    {
+      "id": "ang_clione",
+      "prefix": "ANG",
+      "name": "Sea Angel (Clione)",
+      "scientificName": "Clione limacina",
+      "ecoZone": "ocean_wonder",
+      "rarity": "epic",
+      "minTankGallonsUS": 50,
+      "minTankLiters": 189,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        0,
+        8
+      ],
+      "conservationNote": "Ocean Sanctuary Wonder: sub-arctic cold-water sea butterfly conserved digitally."
+    },
+    {
+      "id": "dmb_octopus",
+      "prefix": "DMB",
+      "name": "Dumbo Octopus",
+      "scientificName": "Grimpoteuthis bathynectes",
+      "ecoZone": "ocean_wonder",
+      "rarity": "epic",
+      "minTankGallonsUS": 120,
+      "minTankLiters": 454,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.025,
+        1.026
+      ],
+      "tempRangeC": [
+        2,
+        6
+      ],
+      "conservationNote": "Ocean Sanctuary Wonder: deep-abyssal cephalopod living 3,000m beneath the waves."
+    },
+    {
+      "id": "flm_scallop",
+      "prefix": "FLM",
+      "name": "Electric Flame Scallop",
+      "scientificName": "Ctenoides ales",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 30,
+      "minTankLiters": 114,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Flashes reflective electric-blue silica waves along its scarlet mantle."
+    },
+    {
+      "id": "hrq_shrimp",
+      "prefix": "HRQ",
+      "name": "Harlequin Painted Shrimp",
+      "scientificName": "Hymenocera picta",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 20,
+      "minTankLiters": 76,
+      "reefSafe": "with_caution",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Porcelain-white reef shrimp adorned with lilac and indigo brushstroke spots."
+    },
+    {
+      "id": "lio_lionfish",
+      "prefix": "LIO",
+      "name": "Volitans Lionfish",
+      "scientificName": "Pterois volitans",
+      "ecoZone": "real_reef",
+      "rarity": "legendary",
+      "minTankGallonsUS": 120,
+      "minTankLiters": 454,
+      "reefSafe": "with_caution",
+      "temperament": "predator_caution",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Majestic feathered fins; in ChillReef triggers gentle stress warning (never eats your fish!)."
+    },
+    {
+      "id": "mnt_manta",
+      "prefix": "MNT",
+      "name": "Deep-Sea Manta Ray",
+      "scientificName": "Mobula birostris",
+      "ecoZone": "ocean_wonder",
+      "rarity": "legendary",
+      "minTankGallonsUS": 50000,
+      "minTankLiters": 189250,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.025,
+        1.026
+      ],
+      "tempRangeC": [
+        21,
+        26
+      ],
+      "conservationNote": "Ocean Sanctuary Wonder: protected pelagic giant welcomed through our digital observation window."
+    },
+    {
+      "id": "trt_turtle",
+      "prefix": "TRT",
+      "name": "Green Sea Turtle Hatchling",
+      "scientificName": "Chelonia mydas",
+      "ecoZone": "ocean_wonder",
+      "rarity": "legendary",
+      "minTankGallonsUS": 50000,
+      "minTankLiters": 189250,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.025,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        27
+      ],
+      "conservationNote": "Ocean Sanctuary Wonder: endangered marine species strictly protected worldwide; digital sanctuary guest only."
+    },
+    {
+      "id": "csk_catshark",
+      "prefix": "CSK",
+      "name": "Coral Catshark",
+      "scientificName": "Atelomycterus marmoratus",
+      "ecoZone": "ocean_wonder",
+      "rarity": "legendary",
+      "minTankGallonsUS": 300,
+      "minTankLiters": 1136,
+      "reefSafe": "with_caution",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        23,
+        26
+      ],
+      "conservationNote": "Ocean Sanctuary Wonder: marbled reef shark requiring specialist public aquarium habitats."
+    },
+    {
+      "id": "nau_nautilus",
+      "prefix": "NAU",
+      "name": "Golden Chambered Nautilus",
+      "scientificName": "Nautilus pompilius",
+      "ecoZone": "ocean_wonder",
+      "rarity": "legendary",
+      "minTankGallonsUS": 500,
+      "minTankLiters": 1892,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.025,
+        1.026
+      ],
+      "tempRangeC": [
+        14,
+        18
+      ],
+      "conservationNote": "Ocean Sanctuary Wonder: CITES Appendix II protected living fossil from cool deep fore-reefs."
+    },
+    {
+      "id": "wsh_whaleshark",
+      "prefix": "WSH",
+      "name": "Starlight Mini Whale Shark",
+      "scientificName": "Rhincodon typus",
+      "ecoZone": "ocean_wonder",
+      "rarity": "legendary",
+      "minTankGallonsUS": 1000000,
+      "minTankLiters": 3785000,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.025,
+        1.026
+      ],
+      "tempRangeC": [
+        21,
+        26
+      ],
+      "conservationNote": "Ocean Sanctuary Wonder: endangered gentle filter-feeding giant celebrated inside our Lv.5 dome window."
+    },
+    {
+      "id": "lds_seadragon",
+      "prefix": "LDS",
+      "name": "Leafy Seadragon",
+      "scientificName": "Phycodurus eques",
+      "ecoZone": "ocean_wonder",
+      "rarity": "legendary",
+      "minTankGallonsUS": 300,
+      "minTankLiters": 1136,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.025,
+        1.026
+      ],
+      "tempRangeC": [
+        14,
+        19
+      ],
+      "conservationNote": "Ocean Sanctuary Wonder: legally protected southern Australian cold-temperate marine emblem."
+    },
+    {
+      "id": "ocl_snowflake",
+      "prefix": "OCL-SNW",
+      "name": "Snowflake Ocellaris",
+      "scientificName": "Amphiprion ocellaris",
+      "ecoZone": "real_reef",
+      "rarity": "bred_morph",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Captive-bred jagged white snowflake barring over vivid orange."
+    },
+    {
+      "id": "ocl_black_snowflake",
+      "prefix": "OCL-BSN",
+      "name": "Black Snowflake Ocellaris",
+      "scientificName": "Amphiprion ocellaris",
+      "ecoZone": "real_reef",
+      "rarity": "bred_morph",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Captive-bred cross pairing jet-black Darwin genes with frosted white snowflake bands."
+    },
+    {
+      "id": "ocl_mosaic",
+      "prefix": "OCL-MOS",
+      "name": "Mosaic Bar Ocellaris",
+      "scientificName": "Amphiprion percula",
+      "ecoZone": "real_reef",
+      "rarity": "bred_morph",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Artistic interconnected white bars bordered in bold ink-black margins."
+    },
+    {
+      "id": "ocl_ribbon",
+      "prefix": "OCL-RBN",
+      "name": "Ribbon Wave Ocellaris",
+      "scientificName": "Amphiprion ocellaris",
+      "ecoZone": "real_reef",
+      "rarity": "bred_morph",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Flowing helmeted white wave stripe curving organically along the flanks."
+    },
+    {
+      "id": "ocl_glacier",
+      "prefix": "OCL-GLC",
+      "name": "Glacier Edge Ocellaris",
+      "scientificName": "Amphiprion ocellaris",
+      "ecoZone": "real_reef",
+      "rarity": "bred_morph",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Deep charcoal-edged snowy patches glowing against burnt amber flanks."
+    },
+    {
+      "id": "ocl_frost_speckle",
+      "prefix": "OCL-FRS",
+      "name": "Frost Speckle Ocellaris",
+      "scientificName": "Amphiprion ocellaris",
+      "ecoZone": "real_reef",
+      "rarity": "bred_morph",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Snow-white body peppered with charming ink freckles and orange fin tips."
+    },
+    {
+      "id": "ocl_obsidian_patch",
+      "prefix": "OCL-OBS",
+      "name": "Obsidian Patch Ocellaris",
+      "scientificName": "Amphiprion ocellaris",
+      "ecoZone": "real_reef",
+      "rarity": "bred_morph",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Dramatic high-contrast jet-black and pure-white cow-patch clownfish morph."
+    },
+    {
+      "id": "ocl_espresso_patch",
+      "prefix": "OCL-ESP",
+      "name": "Espresso Patch Ocellaris",
+      "scientificName": "Amphiprion ocellaris",
+      "ecoZone": "real_reef",
+      "rarity": "bred_morph",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Warm roast-mocha patches sweeping across ivory white flanks."
+    },
+    {
+      "id": "ocl_platinum",
+      "prefix": "OCL-PLT",
+      "name": "Platinum Pearl Ocellaris",
+      "scientificName": "Amphiprion percula",
+      "ecoZone": "real_reef",
+      "rarity": "bred_morph",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Pure iridescent pearl-white body accented with subtle warm amber fins."
+    },
+    {
+      "id": "ocl_lightning",
+      "prefix": "OCL-LTN",
+      "name": "Papua Lightning Maroon",
+      "scientificName": "Amphiprion biaculeatus",
+      "ecoZone": "real_reef",
+      "rarity": "bred_morph",
+      "minTankGallonsUS": 30,
+      "minTankLiters": 114,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Legendary Papua New Guinea wild-origin lightning-reticulated maroon lineage."
+    },
+    {
+      "id": "sea_sakura",
+      "prefix": "SEA-SKR",
+      "name": "Sakura Glow Seahorse",
+      "scientificName": "Hippocampus erectus",
+      "ecoZone": "real_reef",
+      "rarity": "bred_morph",
+      "minTankGallonsUS": 30,
+      "minTankLiters": 114,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.025
+      ],
+      "tempRangeC": [
+        22,
+        24
+      ],
+      "conservationNote": "Soft blossom-pink morph bred under lunar full-moon aquarium cycles."
+    },
+    {
+      "id": "man_nebula",
+      "prefix": "MAN-NEB",
+      "name": "Nebula Violet Mandarin",
+      "scientificName": "Synchiropus splendidus",
+      "ecoZone": "real_reef",
+      "rarity": "bred_morph",
+      "minTankGallonsUS": 30,
+      "minTankLiters": 114,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Cosmic ultraviolet labyrinth pattern emerging from mature pod-rich tanks."
+    },
+    {
+      "id": "puf_starlight",
+      "prefix": "PUF-STR",
+      "name": "Starlight Spotted Puffer",
+      "scientificName": "Diodon holocanthus",
+      "ecoZone": "real_reef",
+      "rarity": "bred_morph",
+      "minTankGallonsUS": 150,
+      "minTankLiters": 568,
+      "reefSafe": "with_caution",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Champagne-gold puffer dusted with starry iridescent speckles."
+    },
+    {
+      "id": "jly_aurora",
+      "prefix": "JLY-AUR",
+      "name": "Aurora Comb Jelly",
+      "scientificName": "Beroe abyssicola",
+      "ecoZone": "ocean_wonder",
+      "rarity": "bred_morph",
+      "minTankGallonsUS": 60,
+      "minTankLiters": 227,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        14,
+        20
+      ],
+      "conservationNote": "Ocean Sanctuary Wonder: diffracts rainbow prism light along beating cilia combs."
+    },
+    {
+      "id": "pbt_tang",
+      "prefix": "PBT",
+      "name": "Powder Blue Tang",
+      "scientificName": "Acanthurus leucosternon",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 125,
+      "minTankLiters": 473,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Showpiece Indian Ocean surgeonfish requiring clean oxygen-rich flow and quarantine care."
+    },
+    {
+      "id": "ach_tang",
+      "prefix": "ACH",
+      "name": "Achilles Tang",
+      "scientificName": "Acanthurus achilles",
+      "ecoZone": "real_reef",
+      "rarity": "legendary",
+      "minTankGallonsUS": 180,
+      "minTankLiters": 681,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Velvet-black surge-zone surgeonfish marked with a blazing orange tail teardrop."
+    },
+    {
+      "id": "gem_tang",
+      "prefix": "GEM",
+      "name": "Gem Tang",
+      "scientificName": "Zebrasoma gemmatum",
+      "ecoZone": "real_reef",
+      "rarity": "legendary",
+      "minTankGallonsUS": 125,
+      "minTankLiters": 473,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Prized Mauritius collector surgeonfish dusted with star-white pearls and a golden tail."
+    },
+    {
+      "id": "slf_tang",
+      "prefix": "SLF",
+      "name": "Sailfin Tang",
+      "scientificName": "Zebrasoma velifer",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 180,
+      "minTankLiters": 681,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Unfurls towering banded dorsal and anal sails while patrolling reef algae."
+    },
+    {
+      "id": "dsj_tang",
+      "prefix": "DSJ",
+      "name": "Desjardini Sailfin Tang",
+      "scientificName": "Zebrasoma desjardinii",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 180,
+      "minTankLiters": 681,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Red Sea sailfin displaying intricate golden stripes and spotted ventral filigree."
+    },
+    {
+      "id": "nas_tang",
+      "prefix": "NAS",
+      "name": "Blonde Naso Tang",
+      "scientificName": "Naso elegans",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 180,
+      "minTankLiters": 681,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Gentle giant unicornfish crowned with a sunlit golden dorsal ridge and streamers."
+    },
+    {
+      "id": "soh_tang",
+      "prefix": "SOH",
+      "name": "Sohal Tang",
+      "scientificName": "Acanthurus sohal",
+      "ecoZone": "real_reef",
+      "rarity": "legendary",
+      "minTankGallonsUS": 250,
+      "minTankLiters": 946,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Sleek Red Sea reef monarch adorned with crisp pinstripes and electric-blue fin rims."
+    },
+    {
+      "id": "clw_tang",
+      "prefix": "CLW",
+      "name": "Clown Tang",
+      "scientificName": "Acanthurus lineatus",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 250,
+      "minTankLiters": 946,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "High-energy surge-zone tang painted in bold electric blue and yellow racing stripes."
+    },
+    {
+      "id": "cnv_tang",
+      "prefix": "CNV",
+      "name": "Convict Tang",
+      "scientificName": "Acanthurus triostegus",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 125,
+      "minTankLiters": 473,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Peaceful silver-and-charcoal schooling surgeonfish that relentlessly mows turf algae."
+    },
+    {
+      "id": "kol_tang",
+      "prefix": "KOL",
+      "name": "Yellow-Eye Kole Tang",
+      "scientificName": "Ctenochaetus strigosus",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 75,
+      "minTankLiters": 284,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Compact Hawaiian bristletooth tang with golden eye ring that polishes rock biofilm."
+    },
+    {
+      "id": "tom_tang",
+      "prefix": "TOM",
+      "name": "Tomini Tang",
+      "scientificName": "Ctenochaetus tominiensis",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 70,
+      "minTankLiters": 265,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Compact flame-finned bristletooth tang prized for grazing film algae in 90cm reefs."
+    },
+    {
+      "id": "sco_tang",
+      "prefix": "SCO",
+      "name": "Scopas Tang",
+      "scientificName": "Zebrasoma scopas",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 90,
+      "minTankLiters": 341,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Hardy bronze-to-charcoal Zebrasoma with subtle azure facial striations."
+    },
+    {
+      "id": "wht_tang",
+      "prefix": "WHT",
+      "name": "Whitecheek Tang",
+      "scientificName": "Acanthurus nigricans",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 125,
+      "minTankLiters": 473,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Velvet-slate surgeonfish accented with a crisp white cheek patch and sunny fin trim."
+    },
+    {
+      "id": "fox_lo",
+      "prefix": "FXL",
+      "name": "One-Spot Foxface",
+      "scientificName": "Siganus unimaculatus",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 75,
+      "minTankLiters": 284,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Peaceful canary-yellow rabbitfish revered as a premier hair and bubble algae grazer."
+    },
+    {
+      "id": "fox_magnificent",
+      "prefix": "FXM",
+      "name": "Magnificent Foxface",
+      "scientificName": "Siganus magnifica",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 125,
+      "minTankLiters": 473,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Andaman Sea showpiece rabbitfish with porcelain flanks, obsidian mask, and crimson fins."
+    },
+    {
+      "id": "cln_tomato",
+      "prefix": "CLT",
+      "name": "Tomato Clownfish",
+      "scientificName": "Amphiprion frenatus",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 20,
+      "minTankLiters": 76,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Hardy crimson-orange anemonefish sporting a single crisp white head band."
+    },
+    {
+      "id": "cln_clarkii",
+      "prefix": "CLK",
+      "name": "Clarkii Clownfish",
+      "scientificName": "Amphiprion clarkii",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 25,
+      "minTankLiters": 95,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Boldest natural anemone symbiont, readily hosting virtually every reef anemone species."
+    },
+    {
+      "id": "cln_skunk",
+      "prefix": "CLS",
+      "name": "Pink Skunk Clownfish",
+      "scientificName": "Amphiprion perideraion",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 20,
+      "minTankLiters": 76,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Gentle peach-pink anemonefish traced with a pearly white dorsal racing stripe."
+    },
+    {
+      "id": "qen_angel",
+      "prefix": "QEN",
+      "name": "Queen Angelfish",
+      "scientificName": "Holacanthus ciliaris",
+      "ecoZone": "real_reef",
+      "rarity": "legendary",
+      "minTankGallonsUS": 250,
+      "minTankLiters": 946,
+      "reefSafe": "with_caution",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Caribbean reef royalty wearing a speckled sapphire crown and sunlit turquoise fins."
+    },
+    {
+      "id": "frn_angel",
+      "prefix": "FRN",
+      "name": "French Angelfish",
+      "scientificName": "Pomacanthus paru",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 250,
+      "minTankLiters": 946,
+      "reefSafe": "with_caution",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Charcoal velvet angelfish with gleaming gold-rimmed scales and flowing streamers."
+    },
+    {
+      "id": "blu_angel",
+      "prefix": "BLR",
+      "name": "Blue Ring Angelfish",
+      "scientificName": "Pomacanthus annularis",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 220,
+      "minTankLiters": 833,
+      "reefSafe": "with_caution",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Amber Indo-Pacific angelfish traced with electric neon-blue sweeping curves and shoulder ring."
+    },
+    {
+      "id": "blf_angel",
+      "prefix": "BLF",
+      "name": "Blueface Angelfish",
+      "scientificName": "Pomacanthus xanthometopon",
+      "ecoZone": "real_reef",
+      "rarity": "legendary",
+      "minTankGallonsUS": 220,
+      "minTankLiters": 833,
+      "reefSafe": "with_caution",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Regal reef centerpiece featuring an intricate cobalt reticulated face and golden eye band."
+    },
+    {
+      "id": "bic_angel",
+      "prefix": "BIC",
+      "name": "Bicolor Angelfish",
+      "scientificName": "Centropyge bicolor",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 55,
+      "minTankLiters": 208,
+      "reefSafe": "with_caution",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Dramatic half-sunshine, half-royal-blue dwarf angelfish darting through reef caves."
+    },
+    {
+      "id": "cbk_angel",
+      "prefix": "CBK",
+      "name": "African Flameback Angelfish",
+      "scientificName": "Centropyge acanthops",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 30,
+      "minTankLiters": 114,
+      "reefSafe": "with_caution",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Feisty compact pygmy angel with a blazing amber dorsal ridge over midnight blue."
+    },
+    {
+      "id": "cby_angel",
+      "prefix": "CBY",
+      "name": "Coral Beauty Angelfish",
+      "scientificName": "Centropyge bispinosa",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 55,
+      "minTankLiters": 208,
+      "reefSafe": "with_caution",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "One of the hardiest dwarf angels, glowing with sunset-orange flanks inside royal purple."
+    },
+    {
+      "id": "lmn_angel",
+      "prefix": "LMN",
+      "name": "Lemonpeel Angelfish",
+      "scientificName": "Centropyge flavissima",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 55,
+      "minTankLiters": 208,
+      "reefSafe": "with_caution",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Radiant pure-lemon dwarf angelfish encircled with electric sapphire eye and gill rings."
+    },
+    {
+      "id": "arb_angel",
+      "prefix": "ARB",
+      "name": "Arabian Angelfish",
+      "scientificName": "Pomacanthus asfur",
+      "ecoZone": "real_reef",
+      "rarity": "legendary",
+      "minTankGallonsUS": 180,
+      "minTankLiters": 681,
+      "reefSafe": "with_caution",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Red Sea crescent angelfish wrapped in indigo velvet with a bold golden moon saddle."
+    },
+    {
+      "id": "maj_angel",
+      "prefix": "MAJ",
+      "name": "Majestic Angelfish",
+      "scientificName": "Pomacanthus navarchus",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 125,
+      "minTankLiters": 473,
+      "reefSafe": "with_caution",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Shy, stunning large angelfish painted in golden-orange mosaic bordered with cobalt."
+    },
+    {
+      "id": "cbf_copperband",
+      "prefix": "CBF",
+      "name": "Copperband Butterflyfish",
+      "scientificName": "Chelmon rostratus",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 75,
+      "minTankLiters": 284,
+      "reefSafe": "with_caution",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Delicate long-snouted butterflyfish prized for probing crevices to clear Aiptasia pests."
+    },
+    {
+      "id": "gld_butterfly",
+      "prefix": "GLB",
+      "name": "Golden Butterflyfish",
+      "scientificName": "Chaetodon semilarvatus",
+      "ecoZone": "real_reef",
+      "rarity": "legendary",
+      "minTankGallonsUS": 125,
+      "minTankLiters": 473,
+      "reefSafe": "with_caution",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Red Sea masked butterflyfish glowing in pure saffron gold with steel-blue cheek mask."
+    },
+    {
+      "id": "thr_butterfly",
+      "prefix": "THB",
+      "name": "Threadfin Butterflyfish",
+      "scientificName": "Chaetodon auriga",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 75,
+      "minTankLiters": 284,
+      "reefSafe": "with_caution",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Hardy chevron-striped butterflyfish trailing a graceful golden dorsal filament."
+    },
+    {
+      "id": "ban_butterfly",
+      "prefix": "BAN",
+      "name": "Longfin Bannerfish",
+      "scientificName": "Heniochus acuminatus",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 100,
+      "minTankLiters": 378,
+      "reefSafe": "with_caution",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Flowing black-and-white pennant swimmer offering hardy Moorish-Idol elegance."
+    },
+    {
+      "id": "rac_butterfly",
+      "prefix": "RAC",
+      "name": "Raccoon Butterflyfish",
+      "scientificName": "Chaetodon lunula",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 75,
+      "minTankLiters": 284,
+      "reefSafe": "with_caution",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Boldly masked golden butterflyfish active around twilight ledges and crevices."
+    },
+    {
+      "id": "pyg_butterfly",
+      "prefix": "PYG",
+      "name": "Yellow Pyramid Butterflyfish",
+      "scientificName": "Hemitaurichthys polylepis",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 125,
+      "minTankLiters": 473,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "True planktivorous reef-safe butterflyfish gliding safely above SPS and LPS gardens."
+    },
+    {
+      "id": "wrs_sixline",
+      "prefix": "W6L",
+      "name": "Six-Line Wrasse",
+      "scientificName": "Pseudocheilinus hexataenia",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 20,
+      "minTankLiters": 76,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Agile rockwork patroller famed for hunting flatworms and coral-irritating pests."
+    },
+    {
+      "id": "wrs_yellow",
+      "prefix": "WYL",
+      "name": "Yellow Coris Wrasse",
+      "scientificName": "Halichoeres chrysus",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 40,
+      "minTankLiters": 151,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Bright canary reef guardian that sleeps beneath fine sand and clears coral pests."
+    },
+    {
+      "id": "wrs_cleaner",
+      "prefix": "WCL",
+      "name": "Bluestreak Cleaner Wrasse",
+      "scientificName": "Labroides dimidiatus",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 50,
+      "minTankLiters": 189,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Reef physician operating bustling cleaning stations that soothe and heal tankmates."
+    },
+    {
+      "id": "wrs_melanurus",
+      "prefix": "WML",
+      "name": "Melanurus Wrasse",
+      "scientificName": "Halichoeres melanurus",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 50,
+      "minTankLiters": 189,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Turquoise-and-coral striped wrasse renowned as the gold standard against coral pests."
+    },
+    {
+      "id": "wrs_fairy",
+      "prefix": "WFR",
+      "name": "McCosker's Flasher Wrasse",
+      "scientificName": "Paracheilinus mccoskeri",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 35,
+      "minTankLiters": 132,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Peaceful open-water wrasse flaring neon scarlet-and-blue dorsal sails during courtship."
+    },
+    {
+      "id": "wrs_leopard",
+      "prefix": "WLP",
+      "name": "Blue Star Leopard Wrasse",
+      "scientificName": "Macropharyngodon bipartitus",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 55,
+      "minTankLiters": 208,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Exquisite sand-sleeping reef jewel foraging pods across mature aragonite beds."
+    },
+    {
+      "id": "dms_yellowtail",
+      "prefix": "DMY",
+      "name": "Yellowtail Damselfish",
+      "scientificName": "Chrysiptera parasema",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 20,
+      "minTankLiters": 76,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Vibrant sapphire damselfish with a bright canary tail suited to spirited nano reefs."
+    },
+    {
+      "id": "dms_fourstripe",
+      "prefix": "DM4",
+      "name": "Four-Stripe Damselfish",
+      "scientificName": "Dascyllus melanurus",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 20,
+      "minTankLiters": 76,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Crisp tuxedo-striped damselfish darting briskly among branching corals."
+    },
+    {
+      "id": "ant_lyretail",
+      "prefix": "ANL",
+      "name": "Lyretail Anthias",
+      "scientificName": "Pseudanthias squamipinnis",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 60,
+      "minTankLiters": 227,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Luminous tangerine shoaling anthias bringing constant sunlit movement to upper water."
+    },
+    {
+      "id": "ant_sunburst",
+      "prefix": "ANS",
+      "name": "Sunburst Fathead Anthias",
+      "scientificName": "Serranocirrhitus latus",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 50,
+      "minTankLiters": 189,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Deep-reef magenta and lemon-gold anthias that glides gracefully near rock overhangs."
+    },
+    {
+      "id": "gob_fire_red",
+      "prefix": "GFR",
+      "name": "Red Firefish Goby",
+      "scientificName": "Nemateleotris magnifica",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 10,
+      "minTankLiters": 38,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Graceful dartfish flashing a tall crimson dorsal antenna in gentle reef currents."
+    },
+    {
+      "id": "gob_diamond",
+      "prefix": "GDM",
+      "name": "Diamond Watchman Goby",
+      "scientificName": "Valenciennea puellaris",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 40,
+      "minTankLiters": 151,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Tireless sand-sifting goby decorated with glowing amber diamonds that keeps beds snow-white."
+    },
+    {
+      "id": "gob_clown_ylw",
+      "prefix": "GCY",
+      "name": "Yellow Clown Goby",
+      "scientificName": "Gobiodon okinawae",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 10,
+      "minTankLiters": 38,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Charming miniature canary goby that lounges snugly inside coral branches."
+    },
+    {
+      "id": "bln_lawnmower",
+      "prefix": "BLM",
+      "name": "Lawnmower Blenny",
+      "scientificName": "Salarias fasciatus",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 25,
+      "minTankLiters": 95,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Expressive eyelashed rock-percher leaving cheerful kiss-prints as it grazes film algae."
+    },
+    {
+      "id": "bln_tailspot",
+      "prefix": "BTS",
+      "name": "Tailspot Blenny",
+      "scientificName": "Ecsenius stigmatura",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Beloved nano blenny peeking from rock holes while steadily nibbling nuisance microalgae."
+    },
+    {
+      "id": "crd_pajama",
+      "prefix": "CPJ",
+      "name": "Pajama Cardinalfish",
+      "scientificName": "Sphaeramia nematoptera",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 20,
+      "minTankLiters": 76,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Whimsical polka-dotted captive-bred cardinalfish hovering calmly in midwater."
+    },
+    {
+      "id": "box_longhorn",
+      "prefix": "BLH",
+      "name": "Longhorn Cowfish",
+      "scientificName": "Lactoria cornuta",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 150,
+      "minTankLiters": 568,
+      "reefSafe": "with_caution",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Adorable horned reef glider that hovers like a tiny golden helicopter."
+    },
+    {
+      "id": "puf_valentini",
+      "prefix": "PVL",
+      "name": "Valentini Saddle Puffer",
+      "scientificName": "Canthigaster valentini",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 30,
+      "minTankLiters": 114,
+      "reefSafe": "with_caution",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Compact saddle-backed toby puffer brimming with curious personality."
+    },
+    {
+      "id": "eel_snowflake",
+      "prefix": "ESN",
+      "name": "Snowflake Moray Eel",
+      "scientificName": "Echidna nebulosa",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 75,
+      "minTankLiters": 284,
+      "reefSafe": "with_caution",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Hardy crustacean-loving reef moray adorned with frosty charcoal snowflake rosettes."
+    },
+    {
+      "id": "eel_garden",
+      "prefix": "EGD",
+      "name": "Spotted Garden Eel",
+      "scientificName": "Heteroconger hassi",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 50,
+      "minTankLiters": 189,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Shy sand-burrowing reef eel swaying serenely from deep aragonite beds to sip plankton."
+    },
+    {
+      "id": "lio_dwarf",
+      "prefix": "LDF",
+      "name": "Fuzzy Dwarf Lionfish",
+      "scientificName": "Dendrochirus brachypterus",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 50,
+      "minTankLiters": 189,
+      "reefSafe": "with_caution",
+      "temperament": "predator_caution",
+      "salinitySG": [
+        1.023,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Compact ruby-banded dwarf lionfish with fanned pectoral plumes (safe cozy caution in ChillReef)."
+    },
+    {
+      "id": "pip_bluestripe",
+      "prefix": "PIP",
+      "name": "Bluestripe Pipefish",
+      "scientificName": "Doryrhamphus excisus",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 25,
+      "minTankLiters": 95,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Delicate flagtail pipefish gliding upside-down under rock arches in search of copepods."
+    },
+    {
+      "id": "shr_fire",
+      "prefix": "SHF",
+      "name": "Blood Red Fire Shrimp",
+      "scientificName": "Lysmata debelius",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 15,
+      "minTankLiters": 57,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Velvet-crimson cleaner shrimp dotted with bright white stars that gently heals tankmates."
+    },
+    {
+      "id": "shr_coral_banded",
+      "prefix": "SCB",
+      "name": "Coral Banded Shrimp",
+      "scientificName": "Stenopus hispidus",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 20,
+      "minTankLiters": 76,
+      "reefSafe": "yes",
+      "temperament": "semi_aggressive",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Dramatic candy-striped boxer shrimp patrolling caves for detritus and bristleworms."
+    },
+    {
+      "id": "shr_sexy",
+      "prefix": "SHX",
+      "name": "Sexy Anemone Shrimp",
+      "scientificName": "Thor amboinensis",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 5,
+      "minTankLiters": 19,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Tiny dancing nano shrimp with upturned white-spotted tail that hosts peacefully in anemones."
+    },
+    {
+      "id": "crb_pompom",
+      "prefix": "CPP",
+      "name": "Pom-Pom Boxer Crab",
+      "scientificName": "Lybia tessellata",
+      "ecoZone": "real_reef",
+      "rarity": "epic",
+      "minTankGallonsUS": 10,
+      "minTankLiters": 38,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Enchanting mosaic crab carrying live miniature anemones in each claw like cheer pom-poms."
+    },
+    {
+      "id": "crb_emerald",
+      "prefix": "CEM",
+      "name": "Emerald Mithrax Crab",
+      "scientificName": "Mithraculus sculptus",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 10,
+      "minTankLiters": 38,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Jade-green reef specialist renowned as the premier natural grazer of nuisance bubble algae."
+    },
+    {
+      "id": "str_fromia",
+      "prefix": "SFR",
+      "name": "Red Fromia Sea Star",
+      "scientificName": "Fromia milleporella",
+      "ecoZone": "real_reef",
+      "rarity": "rare",
+      "minTankGallonsUS": 40,
+      "minTankLiters": 151,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.025,
+        1.026
+      ],
+      "tempRangeC": [
+        24,
+        26
+      ],
+      "conservationNote": "Vivid crimson micro-biofilm sea star gliding softly over mature live rock and sand."
+    },
+    {
+      "id": "snl_nassarius",
+      "prefix": "SNN",
+      "name": "Nassarius Sand Snail",
+      "scientificName": "Nassarius vibex",
+      "ecoZone": "real_reef",
+      "rarity": "common",
+      "minTankGallonsUS": 10,
+      "minTankLiters": 38,
+      "reefSafe": "yes",
+      "temperament": "peaceful",
+      "salinitySG": [
+        1.024,
+        1.026
+      ],
+      "tempRangeC": [
+        23,
+        26
+      ],
+      "conservationNote": "Subterranean reef clean-up crew emerging like tiny periscopes to churn sand and clear waste."
+    }
+  ],
+  "corals": [
+    {
+      "id": "coral_rbta",
+      "name": "Rose Bubble-Tip Anemone",
+      "scientificName": "Entacmaea quadricolor",
+      "category": "soft",
+      "rarity": "common",
+      "parZone": "low",
+      "parRange": [
+        70,
+        140
+      ],
+      "floorFriendly": false,
+      "synergyTag": "anemone_host"
+    },
+    {
+      "id": "coral_carpet",
+      "name": "Neon Green Carpet Anemone",
+      "scientificName": "Stichodactyla haddoni",
+      "category": "soft",
+      "rarity": "rare",
+      "parZone": "low",
+      "parRange": [
+        60,
+        130
+      ],
+      "floorFriendly": true,
+      "synergyTag": "anemone_host"
+    },
+    {
+      "id": "coral_bounce",
+      "name": "Luminous Bounce Mushroom",
+      "scientificName": "Rhodactis sp.",
+      "category": "soft",
+      "rarity": "epic",
+      "parZone": "low",
+      "parRange": [
+        50,
+        110
+      ],
+      "floorFriendly": true,
+      "synergyTag": "low_par_glow"
+    },
+    {
+      "id": "coral_maze",
+      "name": "Neon Maze Brain Coral",
+      "scientificName": "Platygyra sp.",
+      "category": "lps",
+      "rarity": "common",
+      "parZone": "low",
+      "parRange": [
+        75,
+        140
+      ],
+      "floorFriendly": true,
+      "synergyTag": "lps_glow"
+    },
+    {
+      "id": "coral_scoly",
+      "name": "Rainbow Scolymia Donut",
+      "scientificName": "Homophyllia australis",
+      "category": "lps",
+      "rarity": "epic",
+      "parZone": "low",
+      "parRange": [
+        60,
+        120
+      ],
+      "floorFriendly": true,
+      "synergyTag": "showpiece"
+    },
+    {
+      "id": "coral_gsp",
+      "name": "Neon Green Star Polyps (GSP)",
+      "scientificName": "Briareum violaceum",
+      "category": "soft",
+      "rarity": "common",
+      "parZone": "low",
+      "parRange": [
+        50,
+        150
+      ],
+      "floorFriendly": false,
+      "synergyTag": "fast_grower"
+    },
+    {
+      "id": "coral_gold_torch",
+      "name": "24K Gold Torch Coral",
+      "scientificName": "Euphyllia glabrescens",
+      "category": "lps",
+      "rarity": "epic",
+      "parZone": "med",
+      "parRange": [
+        140,
+        230
+      ],
+      "floorFriendly": false,
+      "synergyTag": "euphyllia_flow"
+    },
+    {
+      "id": "coral_hammer",
+      "name": "Purple Tip Hammer Coral",
+      "scientificName": "Fimbriaphyllia ancora",
+      "category": "lps",
+      "rarity": "rare",
+      "parZone": "med",
+      "parRange": [
+        130,
+        210
+      ],
+      "floorFriendly": false,
+      "synergyTag": "euphyllia_flow"
+    },
+    {
+      "id": "coral_frogspawn",
+      "name": "Emerald Frogspawn Coral",
+      "scientificName": "Fimbriaphyllia divisa",
+      "category": "lps",
+      "rarity": "rare",
+      "parZone": "med",
+      "parRange": [
+        130,
+        210
+      ],
+      "floorFriendly": false,
+      "synergyTag": "euphyllia_flow"
+    },
+    {
+      "id": "coral_elegance",
+      "name": "Neon Elegance Coral",
+      "scientificName": "Catalaphyllia jardinei",
+      "category": "lps",
+      "rarity": "epic",
+      "parZone": "med",
+      "parRange": [
+        120,
+        200
+      ],
+      "floorFriendly": true,
+      "synergyTag": "lps_glow"
+    },
+    {
+      "id": "coral_acan",
+      "name": "Rainbow Acan Lord Colony",
+      "scientificName": "Micromussa lordhowensis",
+      "category": "lps",
+      "rarity": "rare",
+      "parZone": "med",
+      "parRange": [
+        110,
+        190
+      ],
+      "floorFriendly": false,
+      "synergyTag": "lps_glow"
+    },
+    {
+      "id": "coral_zoa",
+      "name": "Starlight Zoanthid Garden",
+      "scientificName": "Zoanthus sp.",
+      "category": "soft",
+      "rarity": "common",
+      "parZone": "med",
+      "parRange": [
+        100,
+        200
+      ],
+      "floorFriendly": false,
+      "synergyTag": "fast_grower"
+    },
+    {
+      "id": "coral_birdsnest",
+      "name": "Pink Birdsnest SPS",
+      "scientificName": "Seriatopora hystrix",
+      "category": "sps",
+      "rarity": "rare",
+      "parZone": "high",
+      "parRange": [
+        250,
+        380
+      ],
+      "floorFriendly": false,
+      "synergyTag": "sps_crown"
+    },
+    {
+      "id": "coral_prism_tenuis",
+      "name": "Prism Rainbow Tenuis",
+      "scientificName": "Acropora tenuis",
+      "category": "sps",
+      "rarity": "legendary",
+      "parZone": "high",
+      "parRange": [
+        300,
+        450
+      ],
+      "floorFriendly": false,
+      "synergyTag": "sps_crown"
+    },
+    {
+      "id": "coral_blue_stag",
+      "name": "Electric Blue Staghorn",
+      "scientificName": "Acropora yongei",
+      "category": "sps",
+      "rarity": "epic",
+      "parZone": "high",
+      "parRange": [
+        280,
+        420
+      ],
+      "floorFriendly": false,
+      "synergyTag": "sps_crown"
+    },
+    {
+      "id": "coral_monti",
+      "name": "Sunset Spiral Montipora",
+      "scientificName": "Montipora capricornis",
+      "category": "sps",
+      "rarity": "rare",
+      "parZone": "high",
+      "parRange": [
+        240,
+        360
+      ],
+      "floorFriendly": false,
+      "synergyTag": "sps_crown"
+    },
+    {
+      "id": "coral_sea_fan",
+      "name": "Neon Red Sea Fan",
+      "scientificName": "Gorgonia ventalina",
+      "category": "soft",
+      "rarity": "epic",
+      "parZone": "med",
+      "parRange": [
+        120,
+        200
+      ],
+      "floorFriendly": false,
+      "synergyTag": "reef_sculpt"
+    },
+    {
+      "id": "coral_chalice",
+      "name": "Starfield Glow Chalice",
+      "scientificName": "Echinophyllia aspera",
+      "category": "lps",
+      "rarity": "epic",
+      "parZone": "low",
+      "parRange": [
+        75,
+        150
+      ],
+      "floorFriendly": true,
+      "synergyTag": "lps_glow"
+    },
+    {
+      "id": "wonder_live_rock",
+      "name": "Indonesian Live Rock Arch",
+      "scientificName": "Aquascape Foundation",
+      "category": "wonder",
+      "rarity": "common",
+      "parZone": "wonder",
+      "parRange": [
+        0,
+        500
+      ],
+      "floorFriendly": false,
+      "synergyTag": "eco_boost"
+    },
+    {
+      "id": "wonder_chest",
+      "name": "Sunken Bubble Treasure Chest",
+      "scientificName": "Dynamic Bubble Wonder",
+      "category": "wonder",
+      "rarity": "rare",
+      "parZone": "wonder",
+      "parRange": [
+        0,
+        500
+      ],
+      "floorFriendly": false,
+      "synergyTag": "bubble_maker"
+    },
+    {
+      "id": "wonder_minisub",
+      "name": "Research Yellow Mini-Sub",
+      "scientificName": "Dynamic Reef Wonder",
+      "category": "wonder",
+      "rarity": "epic",
+      "parZone": "wonder",
+      "parRange": [
+        0,
+        500
+      ],
+      "floorFriendly": false,
+      "synergyTag": "research_boost"
+    },
+    {
+      "id": "wonder_atlantis",
+      "name": "Atlantis Luminous Archway",
+      "scientificName": "Ancient Reef Wonder",
+      "category": "wonder",
+      "rarity": "epic",
+      "parZone": "wonder",
+      "parRange": [
+        0,
+        500
+      ],
+      "floorFriendly": false,
+      "synergyTag": "ancient_aura"
+    },
+    {
+      "id": "wonder_torii",
+      "name": "Underwater Luminous Torii",
+      "scientificName": "Zen Reef Wonder",
+      "category": "wonder",
+      "rarity": "legendary",
+      "parZone": "wonder",
+      "parRange": [
+        0,
+        500
+      ],
+      "floorFriendly": false,
+      "synergyTag": "zen_aura"
+    },
+    {
+      "id": "wonder_lantern",
+      "name": "Abyssal Jellyfish Lantern",
+      "scientificName": "Bioluminescent Wonder",
+      "category": "wonder",
+      "rarity": "legendary",
+      "parZone": "wonder",
+      "parRange": [
+        0,
+        500
+      ],
+      "floorFriendly": false,
+      "synergyTag": "bioluminescent"
+    },
+    {
+      "id": "coral_xenia",
+      "name": "Pulsing Pom-Pom Xenia",
+      "scientificName": "Xenia elongata",
+      "category": "soft",
+      "rarity": "common",
+      "parZone": "low",
+      "parRange": [
+        50,
+        140
+      ],
+      "floorFriendly": false,
+      "synergyTag": "fast_grower"
+    },
+    {
+      "id": "coral_toadstool",
+      "name": "Neon Green Toadstool Leather",
+      "scientificName": "Sarcophyton ehrenbergi",
+      "category": "soft",
+      "rarity": "common",
+      "parZone": "low",
+      "parRange": [
+        60,
+        150
+      ],
+      "floorFriendly": false,
+      "synergyTag": "low_par_glow"
+    },
+    {
+      "id": "coral_kenya_tree",
+      "name": "Lavender Kenya Tree Coral",
+      "scientificName": "Capnella imbricata",
+      "category": "soft",
+      "rarity": "common",
+      "parZone": "low",
+      "parRange": [
+        50,
+        140
+      ],
+      "floorFriendly": false,
+      "synergyTag": "fast_grower"
+    },
+    {
+      "id": "coral_clove_firework",
+      "name": "Firework Clove Polyps",
+      "scientificName": "Clavularia viridis",
+      "category": "soft",
+      "rarity": "rare",
+      "parZone": "low",
+      "parRange": [
+        60,
+        150
+      ],
+      "floorFriendly": false,
+      "synergyTag": "low_par_glow"
+    },
+    {
+      "id": "coral_ricordea_fl",
+      "name": "Florida Rainbow Ricordea",
+      "scientificName": "Ricordea florida",
+      "category": "soft",
+      "rarity": "rare",
+      "parZone": "low",
+      "parRange": [
+        50,
+        120
+      ],
+      "floorFriendly": false,
+      "synergyTag": "low_par_glow"
+    },
+    {
+      "id": "coral_yuma_gold",
+      "name": "King Midas Gold Yuma",
+      "scientificName": "Ricordea yuma",
+      "category": "soft",
+      "rarity": "epic",
+      "parZone": "low",
+      "parRange": [
+        50,
+        115
+      ],
+      "floorFriendly": false,
+      "synergyTag": "low_par_glow"
+    },
+    {
+      "id": "coral_jawbreaker",
+      "name": "Tie-Dye Jawbreaker Mushroom",
+      "scientificName": "Discosoma sp.",
+      "category": "soft",
+      "rarity": "legendary",
+      "parZone": "low",
+      "parRange": [
+        45,
+        110
+      ],
+      "floorFriendly": false,
+      "synergyTag": "showpiece"
+    },
+    {
+      "id": "coral_zoa_rasta",
+      "name": "Rasta Rainbow Zoanthids",
+      "scientificName": "Zoanthus sansibaricus",
+      "category": "soft",
+      "rarity": "rare",
+      "parZone": "low",
+      "parRange": [
+        70,
+        160
+      ],
+      "floorFriendly": false,
+      "synergyTag": "fast_grower"
+    },
+    {
+      "id": "coral_zoa_utter",
+      "name": "Utter Chaos Ember Palys",
+      "scientificName": "Palythoa sp.",
+      "category": "soft",
+      "rarity": "epic",
+      "parZone": "low",
+      "parRange": [
+        75,
+        170
+      ],
+      "floorFriendly": false,
+      "synergyTag": "low_par_glow"
+    },
+    {
+      "id": "coral_anemone_sunburst",
+      "name": "Colorado Sunburst Anemone",
+      "scientificName": "Entacmaea quadricolor",
+      "category": "soft",
+      "rarity": "legendary",
+      "parZone": "med",
+      "parRange": [
+        120,
+        220
+      ],
+      "floorFriendly": false,
+      "synergyTag": "anemone_host"
+    },
+    {
+      "id": "coral_rock_flower",
+      "name": "Ultra Rock Flower Anemone",
+      "scientificName": "Phymanthus crucifer",
+      "category": "soft",
+      "rarity": "epic",
+      "parZone": "low",
+      "parRange": [
+        55,
+        130
+      ],
+      "floorFriendly": true,
+      "synergyTag": "low_par_glow"
+    },
+    {
+      "id": "coral_maxi_mini",
+      "name": "Rainbow Maxi-Mini Carpet",
+      "scientificName": "Stichodactyla tapetum",
+      "category": "soft",
+      "rarity": "epic",
+      "parZone": "low",
+      "parRange": [
+        60,
+        140
+      ],
+      "floorFriendly": true,
+      "synergyTag": "anemone_host"
+    },
+    {
+      "id": "coral_holy_grail_torch",
+      "name": "Holy Grail Neon Torch",
+      "scientificName": "Euphyllia glabrescens",
+      "category": "lps",
+      "rarity": "legendary",
+      "parZone": "med",
+      "parRange": [
+        140,
+        230
+      ],
+      "floorFriendly": false,
+      "synergyTag": "euphyllia_flow"
+    },
+    {
+      "id": "coral_dragon_soul_torch",
+      "name": "Dragon Soul Gold Torch",
+      "scientificName": "Euphyllia glabrescens",
+      "category": "lps",
+      "rarity": "epic",
+      "parZone": "med",
+      "parRange": [
+        140,
+        225
+      ],
+      "floorFriendly": false,
+      "synergyTag": "euphyllia_flow"
+    },
+    {
+      "id": "coral_gold_hammer",
+      "name": "24K Gold Wall Hammer",
+      "scientificName": "Fimbriaphyllia ancora",
+      "category": "lps",
+      "rarity": "epic",
+      "parZone": "med",
+      "parRange": [
+        130,
+        210
+      ],
+      "floorFriendly": false,
+      "synergyTag": "euphyllia_flow"
+    },
+    {
+      "id": "coral_octospawn",
+      "name": "Neon Toxic Octospawn",
+      "scientificName": "Fimbriaphyllia divisa",
+      "category": "lps",
+      "rarity": "rare",
+      "parZone": "med",
+      "parRange": [
+        125,
+        205
+      ],
+      "floorFriendly": false,
+      "synergyTag": "euphyllia_flow"
+    },
+    {
+      "id": "coral_goni_red",
+      "name": "Ruby Glitter Goniopora",
+      "scientificName": "Goniopora stokesi",
+      "category": "lps",
+      "rarity": "epic",
+      "parZone": "med",
+      "parRange": [
+        120,
+        200
+      ],
+      "floorFriendly": false,
+      "synergyTag": "lps_glow"
+    },
+    {
+      "id": "coral_alveopora",
+      "name": "Mint Daisy Alveopora",
+      "scientificName": "Alveopora gigas",
+      "category": "lps",
+      "rarity": "rare",
+      "parZone": "low",
+      "parRange": [
+        80,
+        150
+      ],
+      "floorFriendly": false,
+      "synergyTag": "lps_glow"
+    },
+    {
+      "id": "coral_trachy_rainbow",
+      "name": "Rainbow Open Brain Trachy",
+      "scientificName": "Trachyphyllia geoffroyi",
+      "category": "lps",
+      "rarity": "legendary",
+      "parZone": "low",
+      "parRange": [
+        60,
+        130
+      ],
+      "floorFriendly": true,
+      "synergyTag": "showpiece"
+    },
+    {
+      "id": "coral_cynarina",
+      "name": "Ruby Donut Cynarina",
+      "scientificName": "Cynarina lacrymalis",
+      "category": "lps",
+      "rarity": "epic",
+      "parZone": "low",
+      "parRange": [
+        55,
+        120
+      ],
+      "floorFriendly": true,
+      "synergyTag": "showpiece"
+    },
+    {
+      "id": "coral_blasto_merletti",
+      "name": "Ironman Blasto Wellsi",
+      "scientificName": "Blastomussa wellsi",
+      "category": "lps",
+      "rarity": "epic",
+      "parZone": "low",
+      "parRange": [
+        60,
+        130
+      ],
+      "floorFriendly": false,
+      "synergyTag": "lps_glow"
+    },
+    {
+      "id": "coral_duncan",
+      "name": "Australian Whisker Duncan",
+      "scientificName": "Duncanopsammia axifuga",
+      "category": "lps",
+      "rarity": "rare",
+      "parZone": "med",
+      "parRange": [
+        110,
+        190
+      ],
+      "floorFriendly": false,
+      "synergyTag": "lps_glow"
+    },
+    {
+      "id": "coral_bubble",
+      "name": "Pearl Bubble Coral",
+      "scientificName": "Plerogyra sinuosa",
+      "category": "lps",
+      "rarity": "rare",
+      "parZone": "low",
+      "parRange": [
+        65,
+        140
+      ],
+      "floorFriendly": false,
+      "synergyTag": "lps_glow"
+    },
+    {
+      "id": "coral_sun_tubastrea",
+      "name": "Orange Sun Coral (NPS)",
+      "scientificName": "Tubastraea faulkneri",
+      "category": "lps",
+      "rarity": "rare",
+      "parZone": "low",
+      "parRange": [
+        40,
+        110
+      ],
+      "floorFriendly": false,
+      "synergyTag": "low_par_glow"
+    },
+    {
+      "id": "coral_acro_wd",
+      "name": "Prism Sunrise Tenuis",
+      "scientificName": "Acropora tenuis",
+      "category": "sps",
+      "rarity": "legendary",
+      "parZone": "high",
+      "parRange": [
+        300,
+        460
+      ],
+      "floorFriendly": false,
+      "synergyTag": "sps_crown"
+    },
+    {
+      "id": "coral_acro_homewrecker",
+      "name": "Emerald Pink Tenuis",
+      "scientificName": "Acropora tenuis",
+      "category": "sps",
+      "rarity": "legendary",
+      "parZone": "high",
+      "parRange": [
+        300,
+        460
+      ],
+      "floorFriendly": false,
+      "synergyTag": "sps_crown"
+    },
+    {
+      "id": "coral_acro_mille",
+      "name": "Sunset Fuzzy Millepora",
+      "scientificName": "Acropora millepora",
+      "category": "sps",
+      "rarity": "epic",
+      "parZone": "high",
+      "parRange": [
+        280,
+        420
+      ],
+      "floorFriendly": false,
+      "synergyTag": "sps_crown"
+    },
+    {
+      "id": "coral_acro_slimer",
+      "name": "Toxic Green Slimer Acro",
+      "scientificName": "Acropora yongei",
+      "category": "sps",
+      "rarity": "rare",
+      "parZone": "high",
+      "parRange": [
+        250,
+        390
+      ],
+      "floorFriendly": false,
+      "synergyTag": "sps_crown"
+    },
+    {
+      "id": "coral_acro_strawberry",
+      "name": "Strawberry Shortcake Acro",
+      "scientificName": "Acropora microclados",
+      "category": "sps",
+      "rarity": "epic",
+      "parZone": "high",
+      "parRange": [
+        280,
+        430
+      ],
+      "floorFriendly": false,
+      "synergyTag": "sps_crown"
+    },
+    {
+      "id": "coral_monti_grafted",
+      "name": "Sunburst Grafted Monti Cap",
+      "scientificName": "Montipora capricornis",
+      "category": "sps",
+      "rarity": "epic",
+      "parZone": "high",
+      "parRange": [
+        240,
+        370
+      ],
+      "floorFriendly": false,
+      "synergyTag": "sps_crown"
+    },
+    {
+      "id": "coral_monti_digi",
+      "name": "Bubblegum Montipora Digitata",
+      "scientificName": "Montipora digitata",
+      "category": "sps",
+      "rarity": "rare",
+      "parZone": "high",
+      "parRange": [
+        240,
+        370
+      ],
+      "floorFriendly": false,
+      "synergyTag": "sps_crown"
+    },
+    {
+      "id": "coral_stylo_milka",
+      "name": "Milka Purple Stylophora",
+      "scientificName": "Stylophora pistillata",
+      "category": "sps",
+      "rarity": "rare",
+      "parZone": "high",
+      "parRange": [
+        250,
+        380
+      ],
+      "floorFriendly": false,
+      "synergyTag": "sps_crown"
+    },
+    {
+      "id": "coral_poci_rainbow",
+      "name": "Rainbow Pocillopora",
+      "scientificName": "Pocillopora damicornis",
+      "category": "sps",
+      "rarity": "rare",
+      "parZone": "high",
+      "parRange": [
+        240,
+        370
+      ],
+      "floorFriendly": false,
+      "synergyTag": "sps_crown"
+    },
+    {
+      "id": "coral_fungia_orange",
+      "name": "Tangerine Fungia Plate",
+      "scientificName": "Cycloseris fungites",
+      "category": "lps",
+      "rarity": "epic",
+      "parZone": "low",
+      "parRange": [
+        70,
+        145
+      ],
+      "floorFriendly": true,
+      "synergyTag": "showpiece"
+    },
+    {
+      "id": "coral_favia_dragon",
+      "name": "Dragon Soul Favia",
+      "scientificName": "Dipsastraea favus",
+      "category": "lps",
+      "rarity": "epic",
+      "parZone": "med",
+      "parRange": [
+        100,
+        180
+      ],
+      "floorFriendly": false,
+      "synergyTag": "lps_glow"
+    },
+    {
+      "id": "coral_acantho",
+      "name": "Master Rainbow Acanthophyllia",
+      "scientificName": "Acanthophyllia deshayesiana",
+      "category": "lps",
+      "rarity": "legendary",
+      "parZone": "low",
+      "parRange": [
+        55,
+        120
+      ],
+      "floorFriendly": true,
+      "synergyTag": "showpiece"
+    }
+  ]
+}

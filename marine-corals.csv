@@ -1,0 +1,61 @@
+id,name,scientificName,category,rarity,parZone,parMin,parMax,floorFriendly,synergyTag
+coral_rbta,Rose Bubble-Tip Anemone,Entacmaea quadricolor,soft,common,low,70,140,False,anemone_host
+coral_carpet,Neon Green Carpet Anemone,Stichodactyla haddoni,soft,rare,low,60,130,True,anemone_host
+coral_bounce,Luminous Bounce Mushroom,Rhodactis sp.,soft,epic,low,50,110,True,low_par_glow
+coral_maze,Neon Maze Brain Coral,Platygyra sp.,lps,common,low,75,140,True,lps_glow
+coral_scoly,Rainbow Scolymia Donut,Homophyllia australis,lps,epic,low,60,120,True,showpiece
+coral_gsp,Neon Green Star Polyps (GSP),Briareum violaceum,soft,common,low,50,150,False,fast_grower
+coral_gold_torch,24K Gold Torch Coral,Euphyllia glabrescens,lps,epic,med,140,230,False,euphyllia_flow
+coral_hammer,Purple Tip Hammer Coral,Fimbriaphyllia ancora,lps,rare,med,130,210,False,euphyllia_flow
+coral_frogspawn,Emerald Frogspawn Coral,Fimbriaphyllia divisa,lps,rare,med,130,210,False,euphyllia_flow
+coral_elegance,Neon Elegance Coral,Catalaphyllia jardinei,lps,epic,med,120,200,True,lps_glow
+coral_acan,Rainbow Acan Lord Colony,Micromussa lordhowensis,lps,rare,med,110,190,False,lps_glow
+coral_zoa,Starlight Zoanthid Garden,Zoanthus sp.,soft,common,med,100,200,False,fast_grower
+coral_birdsnest,Pink Birdsnest SPS,Seriatopora hystrix,sps,rare,high,250,380,False,sps_crown
+coral_prism_tenuis,Prism Rainbow Tenuis,Acropora tenuis,sps,legendary,high,300,450,False,sps_crown
+coral_blue_stag,Electric Blue Staghorn,Acropora yongei,sps,epic,high,280,420,False,sps_crown
+coral_monti,Sunset Spiral Montipora,Montipora capricornis,sps,rare,high,240,360,False,sps_crown
+coral_sea_fan,Neon Red Sea Fan,Gorgonia ventalina,soft,epic,med,120,200,False,reef_sculpt
+coral_chalice,Starfield Glow Chalice,Echinophyllia aspera,lps,epic,low,75,150,True,lps_glow
+wonder_live_rock,Indonesian Live Rock Arch,Aquascape Foundation,wonder,common,wonder,0,500,False,eco_boost
+wonder_chest,Sunken Bubble Treasure Chest,Dynamic Bubble Wonder,wonder,rare,wonder,0,500,False,bubble_maker
+wonder_minisub,Research Yellow Mini-Sub,Dynamic Reef Wonder,wonder,epic,wonder,0,500,False,research_boost
+wonder_atlantis,Atlantis Luminous Archway,Ancient Reef Wonder,wonder,epic,wonder,0,500,False,ancient_aura
+wonder_torii,Underwater Luminous Torii,Zen Reef Wonder,wonder,legendary,wonder,0,500,False,zen_aura
+wonder_lantern,Abyssal Jellyfish Lantern,Bioluminescent Wonder,wonder,legendary,wonder,0,500,False,bioluminescent
+coral_xenia,Pulsing Pom-Pom Xenia,Xenia elongata,soft,common,low,50,140,False,fast_grower
+coral_toadstool,Neon Green Toadstool Leather,Sarcophyton ehrenbergi,soft,common,low,60,150,False,low_par_glow
+coral_kenya_tree,Lavender Kenya Tree Coral,Capnella imbricata,soft,common,low,50,140,False,fast_grower
+coral_clove_firework,Firework Clove Polyps,Clavularia viridis,soft,rare,low,60,150,False,low_par_glow
+coral_ricordea_fl,Florida Rainbow Ricordea,Ricordea florida,soft,rare,low,50,120,False,low_par_glow
+coral_yuma_gold,King Midas Gold Yuma,Ricordea yuma,soft,epic,low,50,115,False,low_par_glow
+coral_jawbreaker,Tie-Dye Jawbreaker Mushroom,Discosoma sp.,soft,legendary,low,45,110,False,showpiece
+coral_zoa_rasta,Rasta Rainbow Zoanthids,Zoanthus sansibaricus,soft,rare,low,70,160,False,fast_grower
+coral_zoa_utter,Utter Chaos Ember Palys,Palythoa sp.,soft,epic,low,75,170,False,low_par_glow
+coral_anemone_sunburst,Colorado Sunburst Anemone,Entacmaea quadricolor,soft,legendary,med,120,220,False,anemone_host
+coral_rock_flower,Ultra Rock Flower Anemone,Phymanthus crucifer,soft,epic,low,55,130,True,low_par_glow
+coral_maxi_mini,Rainbow Maxi-Mini Carpet,Stichodactyla tapetum,soft,epic,low,60,140,True,anemone_host
+coral_holy_grail_torch,Holy Grail Neon Torch,Euphyllia glabrescens,lps,legendary,med,140,230,False,euphyllia_flow
+coral_dragon_soul_torch,Dragon Soul Gold Torch,Euphyllia glabrescens,lps,epic,med,140,225,False,euphyllia_flow
+coral_gold_hammer,24K Gold Wall Hammer,Fimbriaphyllia ancora,lps,epic,med,130,210,False,euphyllia_flow
+coral_octospawn,Neon Toxic Octospawn,Fimbriaphyllia divisa,lps,rare,med,125,205,False,euphyllia_flow
+coral_goni_red,Ruby Glitter Goniopora,Goniopora stokesi,lps,epic,med,120,200,False,lps_glow
+coral_alveopora,Mint Daisy Alveopora,Alveopora gigas,lps,rare,low,80,150,False,lps_glow
+coral_trachy_rainbow,Rainbow Open Brain Trachy,Trachyphyllia geoffroyi,lps,legendary,low,60,130,True,showpiece
+coral_cynarina,Ruby Donut Cynarina,Cynarina lacrymalis,lps,epic,low,55,120,True,showpiece
+coral_blasto_merletti,Ironman Blasto Wellsi,Blastomussa wellsi,lps,epic,low,60,130,False,lps_glow
+coral_duncan,Australian Whisker Duncan,Duncanopsammia axifuga,lps,rare,med,110,190,False,lps_glow
+coral_bubble,Pearl Bubble Coral,Plerogyra sinuosa,lps,rare,low,65,140,False,lps_glow
+coral_sun_tubastrea,Orange Sun Coral (NPS),Tubastraea faulkneri,lps,rare,low,40,110,False,low_par_glow
+coral_acro_wd,Prism Sunrise Tenuis,Acropora tenuis,sps,legendary,high,300,460,False,sps_crown
+coral_acro_homewrecker,Emerald Pink Tenuis,Acropora tenuis,sps,legendary,high,300,460,False,sps_crown
+coral_acro_mille,Sunset Fuzzy Millepora,Acropora millepora,sps,epic,high,280,420,False,sps_crown
+coral_acro_slimer,Toxic Green Slimer Acro,Acropora yongei,sps,rare,high,250,390,False,sps_crown
+coral_acro_strawberry,Strawberry Shortcake Acro,Acropora microclados,sps,epic,high,280,430,False,sps_crown
+coral_monti_grafted,Sunburst Grafted Monti Cap,Montipora capricornis,sps,epic,high,240,370,False,sps_crown
+coral_monti_digi,Bubblegum Montipora Digitata,Montipora digitata,sps,rare,high,240,370,False,sps_crown
+coral_stylo_milka,Milka Purple Stylophora,Stylophora pistillata,sps,rare,high,250,380,False,sps_crown
+coral_poci_rainbow,Rainbow Pocillopora,Pocillopora damicornis,sps,rare,high,240,370,False,sps_crown
+coral_fungia_orange,Tangerine Fungia Plate,Cycloseris fungites,lps,epic,low,70,145,True,showpiece
+coral_favia_dragon,Dragon Soul Favia,Dipsastraea favus,lps,epic,med,100,180,False,lps_glow
+coral_acantho,Master Rainbow Acanthophyllia,Acanthophyllia deshayesiana,lps,legendary,low,55,120,True,showpiece

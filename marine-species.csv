@@ -1,0 +1,121 @@
+id,prefix,name,scientificName,ecoZone,rarity,minTankGallonsUS,minTankLiters,reefSafe,temperament,salinitySGMin,salinitySGMax,tempMinC,tempMaxC,conservationNote
+ocl_classic,OCL,Classic Orange Ocellaris,Amphiprion ocellaris,real_reef,common,15,57,yes,peaceful,1.023,1.026,24,26,Widely aquacultured captive-bred starter marine species.
+trb_snail,TRB,Mexican Turbo Snail,Turbo fluctuosus,real_reef,common,10,38,yes,peaceful,1.024,1.026,22,26,Essential reef clean-up crew grazer for film and hair algae.
+csh_shrimp,CSH,Scarlet Skunk Cleaner Shrimp,Lysmata amboinensis,real_reef,common,10,38,yes,peaceful,1.024,1.026,24,26,Sets up natural cleaning stations and reduces fish stress.
+psh_shrimp,PSH,Peppermint Shrimp,Lysmata wurdemanni,real_reef,common,10,38,with_caution,peaceful,1.024,1.026,23,26,Famous biological helper against nuisance glass anemones.
+hrm_crab,HRM,Blue-Legged Hermit Crab,Clibanarius tricolor,real_reef,common,5,19,yes,peaceful,1.023,1.026,24,27,Scavenges leftover food and swaps into spare shells as it grows.
+sts_star,STS,Sand-Sifting Sea Star,Astropecten polyacanthus,real_reef,common,40,151,yes,peaceful,1.025,1.026,24,26,Aerates mature reef sandbeds to keep substrate sparkling clean.
+aky_oyster,AKY,Akoya Pearl Oyster,Pinctada fucata,real_reef,common,15,57,yes,peaceful,1.024,1.026,22,26,Filter-feeding marine bivalve prized for lustrous nacre.
+fir_goby,FIR,Purple Firefish,Nemateleotris decora,real_reef,common,10,38,yes,peaceful,1.023,1.026,24,26,Ideal peaceful nano-reef centerpiece that hovers gracefully in open water.
+chr_chromis,CHR,Blue-Green Reef Chromis,Chromis viridis,real_reef,common,20,76,yes,peaceful,1.023,1.026,24,27,Shimmering peaceful schooling damselfish for bright reef shimmer.
+crd_cardinal,CRD,Banggai Cardinalfish,Pterapogon kauderni,real_reef,common,15,57,yes,peaceful,1.023,1.026,24,26,Endangered in the wild—always choose sustainable captive-bred fish.
+gob_watchman,GOB,Yellow Watchman Goby,Cryptocentrus cinctus,real_reef,common,10,38,yes,peaceful,1.023,1.026,24,26,Beloved nano reef bottom-dweller with expressive blue-speckled cheeks.
+ocl_black_darwin,OCL-BLK,Jet Black Darwin Ocellaris,Amphiprion ocellaris,real_reef,rare,15,57,yes,peaceful,1.023,1.026,24,26,Natural melanistic Australian variant with jet-black body and bright orange nose.
+rbt_tang,RBT,Regal Blue Tang,Paracanthurus hepatus,real_reef,rare,180,681,yes,peaceful,1.023,1.026,24,26,Active open-water swimmer requiring large mature tanks (unlocked at Lv.3+).
+ytn_tang,YTN,Yellow Tang,Zebrasoma flavescens,real_reef,rare,100,378,yes,semi_aggressive,1.023,1.026,24,26,Captive-bred Hawaiian icon prized for vigorous reef algae grazing.
+ptn_tang,PTN,Purple Tang,Zebrasoma xanthurum,real_reef,rare,125,473,yes,semi_aggressive,1.023,1.026,24,26,Red Sea tang with royal violet velvet flanks and bright yellow tail.
+puf_puffer,PUF,Porcupine Puffer,Diodon holocanthus,real_reef,rare,150,568,with_caution,semi_aggressive,1.023,1.026,24,26,Puppy-like interactive swimmer; in real reefs may nip ornamental shrimp.
+box_cowfish,BOX,Yellow Polka-Dot Boxfish,Ostracion cubicus,real_reef,rare,120,454,with_caution,peaceful,1.023,1.026,24,26,Juveniles resemble cheerful yellow polka-dot cubes hovering over rockwork.
+roy_gramma,ROY,Royal Gramma Basslet,Gramma loreto,real_reef,rare,20,76,yes,peaceful,1.023,1.026,24,26,Striking magenta-to-gold gradient reef jewel suited to nano tanks.
+bln_midas,BLN,Midas Blenny,Ecsenius midas,real_reef,rare,30,114,yes,peaceful,1.023,1.026,24,26,Perches inside rock crevices and swims with an undulating golden glide.
+drg_ruby,DRG,Ruby Red Dragonet,Synchiropus sycorax,real_reef,rare,30,114,yes,peaceful,1.024,1.026,24,26,Peaceful pod-forager thriving in mature reefs with thriving refugiums.
+fsh_hawkfish,FSH,Longnose Hawkfish,Oxycirrhites typus,real_reef,rare,30,114,with_caution,semi_aggressive,1.023,1.026,24,26,Iconic red-and-white tartan plaid fish that perches proudly atop corals.
+jly_moon,JLY,Luminous Moon Jellyfish,Aurelia aurita,ocean_wonder,rare,40,151,yes,peaceful,1.024,1.026,16,22,Ocean Sanctuary Wonder: real moon jellies require specialized kreisel flow tanks.
+lsh_leafsheep,LSH,Leaf Sheep Sea Slug,Costasiella kuroshimae,real_reef,rare,15,57,yes,peaceful,1.024,1.026,23,26,Photosynthetic sacoglossan slug famous for its leafy solar-powered cerata.
+urc_tuxedo,URC,Blue Tuxedo Urchin,Mespilia globulus,real_reef,rare,20,76,yes,peaceful,1.024,1.026,24,26,Reef-safe algae grazer that adorably carries small shells like hats.
+max_clam,MAX,Aurora Maxima Clam,Tridacna maxima,real_reef,rare,30,114,yes,peaceful,1.025,1.026,24,26,Aquacultured giant reef clam with iridescent photosynthetic blue-gold mantle.
+fla_angel,FLA,Flame Angelfish,Centropyge loriculus,real_reef,epic,55,208,with_caution,semi_aggressive,1.023,1.026,24,26,Radiant crimson-orange dwarf angel framed with electric cobalt fin edges.
+man_dragonet,MAN,Mandarin Dragonet,Synchiropus splendidus,real_reef,epic,30,114,yes,peaceful,1.024,1.026,24,26,One of only two known vertebrates producing true cellular blue pigment.
+sea_horse,SEA,Golden Lined Seahorse,Hippocampus erectus,real_reef,epic,30,114,yes,peaceful,1.023,1.025,22,24,Captive-bred gentle hitcher preferring calm currents and macroalgae.
+idl_moorish,IDL,Moorish Idol,Zanclus cornutus,real_reef,epic,125,473,with_caution,peaceful,1.024,1.026,24,26,Iconic trailing dorsal streamer; notoriously delicate in home aquariums.
+emp_angel,EMP,Emperor Angelfish,Pomacanthus imperator,real_reef,epic,220,833,with_caution,semi_aggressive,1.023,1.026,24,26,Transforms dramatically from concentric sapphire rings to gold-striped royalty.
+ant_anthias,ANT,Squarespot Anthias,Pseudanthias pleurotaenia,real_reef,epic,75,284,yes,peaceful,1.024,1.026,24,26,Dazzling orchid-magenta open-water swimmer with luminous flank patch.
+clm_ribbon_eel,CLM,Blue Ribbon Eel,Rhinomuraena quaesita,real_reef,epic,100,378,yes,semi_aggressive,1.024,1.026,24,26,Slender sapphire moray undulating like silk through live-rock burrows.
+ang_clione,ANG,Sea Angel (Clione),Clione limacina,ocean_wonder,epic,50,189,yes,peaceful,1.024,1.026,0,8,Ocean Sanctuary Wonder: sub-arctic cold-water sea butterfly conserved digitally.
+dmb_octopus,DMB,Dumbo Octopus,Grimpoteuthis bathynectes,ocean_wonder,epic,120,454,yes,peaceful,1.025,1.026,2,6,"Ocean Sanctuary Wonder: deep-abyssal cephalopod living 3,000m beneath the waves."
+flm_scallop,FLM,Electric Flame Scallop,Ctenoides ales,real_reef,epic,30,114,yes,peaceful,1.024,1.026,24,26,Flashes reflective electric-blue silica waves along its scarlet mantle.
+hrq_shrimp,HRQ,Harlequin Painted Shrimp,Hymenocera picta,real_reef,epic,20,76,with_caution,peaceful,1.024,1.026,24,26,Porcelain-white reef shrimp adorned with lilac and indigo brushstroke spots.
+lio_lionfish,LIO,Volitans Lionfish,Pterois volitans,real_reef,legendary,120,454,with_caution,predator_caution,1.023,1.026,24,26,Majestic feathered fins; in ChillReef triggers gentle stress warning (never eats your fish!).
+mnt_manta,MNT,Deep-Sea Manta Ray,Mobula birostris,ocean_wonder,legendary,50000,189250,yes,peaceful,1.025,1.026,21,26,Ocean Sanctuary Wonder: protected pelagic giant welcomed through our digital observation window.
+trt_turtle,TRT,Green Sea Turtle Hatchling,Chelonia mydas,ocean_wonder,legendary,50000,189250,yes,peaceful,1.025,1.026,24,27,Ocean Sanctuary Wonder: endangered marine species strictly protected worldwide; digital sanctuary guest only.
+csk_catshark,CSK,Coral Catshark,Atelomycterus marmoratus,ocean_wonder,legendary,300,1136,with_caution,semi_aggressive,1.024,1.026,23,26,Ocean Sanctuary Wonder: marbled reef shark requiring specialist public aquarium habitats.
+nau_nautilus,NAU,Golden Chambered Nautilus,Nautilus pompilius,ocean_wonder,legendary,500,1892,yes,peaceful,1.025,1.026,14,18,Ocean Sanctuary Wonder: CITES Appendix II protected living fossil from cool deep fore-reefs.
+wsh_whaleshark,WSH,Starlight Mini Whale Shark,Rhincodon typus,ocean_wonder,legendary,1000000,3785000,yes,peaceful,1.025,1.026,21,26,Ocean Sanctuary Wonder: endangered gentle filter-feeding giant celebrated inside our Lv.5 dome window.
+lds_seadragon,LDS,Leafy Seadragon,Phycodurus eques,ocean_wonder,legendary,300,1136,yes,peaceful,1.025,1.026,14,19,Ocean Sanctuary Wonder: legally protected southern Australian cold-temperate marine emblem.
+ocl_snowflake,OCL-SNW,Snowflake Ocellaris,Amphiprion ocellaris,real_reef,bred_morph,15,57,yes,peaceful,1.023,1.026,24,26,Captive-bred jagged white snowflake barring over vivid orange.
+ocl_black_snowflake,OCL-BSN,Black Snowflake Ocellaris,Amphiprion ocellaris,real_reef,bred_morph,15,57,yes,peaceful,1.023,1.026,24,26,Captive-bred cross pairing jet-black Darwin genes with frosted white snowflake bands.
+ocl_mosaic,OCL-MOS,Mosaic Bar Ocellaris,Amphiprion percula,real_reef,bred_morph,15,57,yes,peaceful,1.023,1.026,24,26,Artistic interconnected white bars bordered in bold ink-black margins.
+ocl_ribbon,OCL-RBN,Ribbon Wave Ocellaris,Amphiprion ocellaris,real_reef,bred_morph,15,57,yes,peaceful,1.023,1.026,24,26,Flowing helmeted white wave stripe curving organically along the flanks.
+ocl_glacier,OCL-GLC,Glacier Edge Ocellaris,Amphiprion ocellaris,real_reef,bred_morph,15,57,yes,peaceful,1.023,1.026,24,26,Deep charcoal-edged snowy patches glowing against burnt amber flanks.
+ocl_frost_speckle,OCL-FRS,Frost Speckle Ocellaris,Amphiprion ocellaris,real_reef,bred_morph,15,57,yes,peaceful,1.023,1.026,24,26,Snow-white body peppered with charming ink freckles and orange fin tips.
+ocl_obsidian_patch,OCL-OBS,Obsidian Patch Ocellaris,Amphiprion ocellaris,real_reef,bred_morph,15,57,yes,peaceful,1.023,1.026,24,26,Dramatic high-contrast jet-black and pure-white cow-patch clownfish morph.
+ocl_espresso_patch,OCL-ESP,Espresso Patch Ocellaris,Amphiprion ocellaris,real_reef,bred_morph,15,57,yes,peaceful,1.023,1.026,24,26,Warm roast-mocha patches sweeping across ivory white flanks.
+ocl_platinum,OCL-PLT,Platinum Pearl Ocellaris,Amphiprion percula,real_reef,bred_morph,15,57,yes,peaceful,1.023,1.026,24,26,Pure iridescent pearl-white body accented with subtle warm amber fins.
+ocl_lightning,OCL-LTN,Papua Lightning Maroon,Amphiprion biaculeatus,real_reef,bred_morph,30,114,yes,semi_aggressive,1.023,1.026,24,26,Legendary Papua New Guinea wild-origin lightning-reticulated maroon lineage.
+sea_sakura,SEA-SKR,Sakura Glow Seahorse,Hippocampus erectus,real_reef,bred_morph,30,114,yes,peaceful,1.023,1.025,22,24,Soft blossom-pink morph bred under lunar full-moon aquarium cycles.
+man_nebula,MAN-NEB,Nebula Violet Mandarin,Synchiropus splendidus,real_reef,bred_morph,30,114,yes,peaceful,1.024,1.026,24,26,Cosmic ultraviolet labyrinth pattern emerging from mature pod-rich tanks.
+puf_starlight,PUF-STR,Starlight Spotted Puffer,Diodon holocanthus,real_reef,bred_morph,150,568,with_caution,peaceful,1.023,1.026,24,26,Champagne-gold puffer dusted with starry iridescent speckles.
+jly_aurora,JLY-AUR,Aurora Comb Jelly,Beroe abyssicola,ocean_wonder,bred_morph,60,227,yes,peaceful,1.024,1.026,14,20,Ocean Sanctuary Wonder: diffracts rainbow prism light along beating cilia combs.
+pbt_tang,PBT,Powder Blue Tang,Acanthurus leucosternon,real_reef,epic,125,473,yes,semi_aggressive,1.023,1.026,24,26,Showpiece Indian Ocean surgeonfish requiring clean oxygen-rich flow and quarantine care.
+ach_tang,ACH,Achilles Tang,Acanthurus achilles,real_reef,legendary,180,681,yes,semi_aggressive,1.024,1.026,24,26,Velvet-black surge-zone surgeonfish marked with a blazing orange tail teardrop.
+gem_tang,GEM,Gem Tang,Zebrasoma gemmatum,real_reef,legendary,125,473,yes,semi_aggressive,1.023,1.026,24,26,Prized Mauritius collector surgeonfish dusted with star-white pearls and a golden tail.
+slf_tang,SLF,Sailfin Tang,Zebrasoma velifer,real_reef,rare,180,681,yes,semi_aggressive,1.023,1.026,24,26,Unfurls towering banded dorsal and anal sails while patrolling reef algae.
+dsj_tang,DSJ,Desjardini Sailfin Tang,Zebrasoma desjardinii,real_reef,epic,180,681,yes,semi_aggressive,1.023,1.026,24,26,Red Sea sailfin displaying intricate golden stripes and spotted ventral filigree.
+nas_tang,NAS,Blonde Naso Tang,Naso elegans,real_reef,epic,180,681,yes,peaceful,1.023,1.026,24,26,Gentle giant unicornfish crowned with a sunlit golden dorsal ridge and streamers.
+soh_tang,SOH,Sohal Tang,Acanthurus sohal,real_reef,legendary,250,946,yes,semi_aggressive,1.024,1.026,24,26,Sleek Red Sea reef monarch adorned with crisp pinstripes and electric-blue fin rims.
+clw_tang,CLW,Clown Tang,Acanthurus lineatus,real_reef,epic,250,946,yes,semi_aggressive,1.023,1.026,24,26,High-energy surge-zone tang painted in bold electric blue and yellow racing stripes.
+cnv_tang,CNV,Convict Tang,Acanthurus triostegus,real_reef,common,125,473,yes,peaceful,1.023,1.026,24,26,Peaceful silver-and-charcoal schooling surgeonfish that relentlessly mows turf algae.
+kol_tang,KOL,Yellow-Eye Kole Tang,Ctenochaetus strigosus,real_reef,rare,75,284,yes,peaceful,1.023,1.026,24,26,Compact Hawaiian bristletooth tang with golden eye ring that polishes rock biofilm.
+tom_tang,TOM,Tomini Tang,Ctenochaetus tominiensis,real_reef,rare,70,265,yes,peaceful,1.023,1.026,24,26,Compact flame-finned bristletooth tang prized for grazing film algae in 90cm reefs.
+sco_tang,SCO,Scopas Tang,Zebrasoma scopas,real_reef,common,90,341,yes,semi_aggressive,1.023,1.026,24,26,Hardy bronze-to-charcoal Zebrasoma with subtle azure facial striations.
+wht_tang,WHT,Whitecheek Tang,Acanthurus nigricans,real_reef,epic,125,473,yes,semi_aggressive,1.023,1.026,24,26,Velvet-slate surgeonfish accented with a crisp white cheek patch and sunny fin trim.
+fox_lo,FXL,One-Spot Foxface,Siganus unimaculatus,real_reef,rare,75,284,yes,peaceful,1.023,1.026,24,26,Peaceful canary-yellow rabbitfish revered as a premier hair and bubble algae grazer.
+fox_magnificent,FXM,Magnificent Foxface,Siganus magnifica,real_reef,epic,125,473,yes,peaceful,1.023,1.026,24,26,"Andaman Sea showpiece rabbitfish with porcelain flanks, obsidian mask, and crimson fins."
+cln_tomato,CLT,Tomato Clownfish,Amphiprion frenatus,real_reef,common,20,76,yes,semi_aggressive,1.023,1.026,24,26,Hardy crimson-orange anemonefish sporting a single crisp white head band.
+cln_clarkii,CLK,Clarkii Clownfish,Amphiprion clarkii,real_reef,common,25,95,yes,semi_aggressive,1.023,1.026,24,26,"Boldest natural anemone symbiont, readily hosting virtually every reef anemone species."
+cln_skunk,CLS,Pink Skunk Clownfish,Amphiprion perideraion,real_reef,rare,20,76,yes,peaceful,1.023,1.026,24,26,Gentle peach-pink anemonefish traced with a pearly white dorsal racing stripe.
+qen_angel,QEN,Queen Angelfish,Holacanthus ciliaris,real_reef,legendary,250,946,with_caution,semi_aggressive,1.023,1.026,24,26,Caribbean reef royalty wearing a speckled sapphire crown and sunlit turquoise fins.
+frn_angel,FRN,French Angelfish,Pomacanthus paru,real_reef,epic,250,946,with_caution,semi_aggressive,1.023,1.026,24,26,Charcoal velvet angelfish with gleaming gold-rimmed scales and flowing streamers.
+blu_angel,BLR,Blue Ring Angelfish,Pomacanthus annularis,real_reef,epic,220,833,with_caution,semi_aggressive,1.023,1.026,24,26,Amber Indo-Pacific angelfish traced with electric neon-blue sweeping curves and shoulder ring.
+blf_angel,BLF,Blueface Angelfish,Pomacanthus xanthometopon,real_reef,legendary,220,833,with_caution,semi_aggressive,1.023,1.026,24,26,Regal reef centerpiece featuring an intricate cobalt reticulated face and golden eye band.
+bic_angel,BIC,Bicolor Angelfish,Centropyge bicolor,real_reef,rare,55,208,with_caution,semi_aggressive,1.023,1.026,24,26,"Dramatic half-sunshine, half-royal-blue dwarf angelfish darting through reef caves."
+cbk_angel,CBK,African Flameback Angelfish,Centropyge acanthops,real_reef,rare,30,114,with_caution,semi_aggressive,1.023,1.026,24,26,Feisty compact pygmy angel with a blazing amber dorsal ridge over midnight blue.
+cby_angel,CBY,Coral Beauty Angelfish,Centropyge bispinosa,real_reef,rare,55,208,with_caution,peaceful,1.023,1.026,24,26,"One of the hardiest dwarf angels, glowing with sunset-orange flanks inside royal purple."
+lmn_angel,LMN,Lemonpeel Angelfish,Centropyge flavissima,real_reef,rare,55,208,with_caution,semi_aggressive,1.023,1.026,24,26,Radiant pure-lemon dwarf angelfish encircled with electric sapphire eye and gill rings.
+arb_angel,ARB,Arabian Angelfish,Pomacanthus asfur,real_reef,legendary,180,681,with_caution,semi_aggressive,1.024,1.026,24,26,Red Sea crescent angelfish wrapped in indigo velvet with a bold golden moon saddle.
+maj_angel,MAJ,Majestic Angelfish,Pomacanthus navarchus,real_reef,epic,125,473,with_caution,peaceful,1.023,1.026,24,26,"Shy, stunning large angelfish painted in golden-orange mosaic bordered with cobalt."
+cbf_copperband,CBF,Copperband Butterflyfish,Chelmon rostratus,real_reef,epic,75,284,with_caution,peaceful,1.023,1.026,24,26,Delicate long-snouted butterflyfish prized for probing crevices to clear Aiptasia pests.
+gld_butterfly,GLB,Golden Butterflyfish,Chaetodon semilarvatus,real_reef,legendary,125,473,with_caution,peaceful,1.024,1.026,24,26,Red Sea masked butterflyfish glowing in pure saffron gold with steel-blue cheek mask.
+thr_butterfly,THB,Threadfin Butterflyfish,Chaetodon auriga,real_reef,rare,75,284,with_caution,peaceful,1.023,1.026,24,26,Hardy chevron-striped butterflyfish trailing a graceful golden dorsal filament.
+ban_butterfly,BAN,Longfin Bannerfish,Heniochus acuminatus,real_reef,rare,100,378,with_caution,peaceful,1.023,1.026,24,26,Flowing black-and-white pennant swimmer offering hardy Moorish-Idol elegance.
+rac_butterfly,RAC,Raccoon Butterflyfish,Chaetodon lunula,real_reef,rare,75,284,with_caution,peaceful,1.023,1.026,24,26,Boldly masked golden butterflyfish active around twilight ledges and crevices.
+pyg_butterfly,PYG,Yellow Pyramid Butterflyfish,Hemitaurichthys polylepis,real_reef,epic,125,473,yes,peaceful,1.023,1.026,24,26,True planktivorous reef-safe butterflyfish gliding safely above SPS and LPS gardens.
+wrs_sixline,W6L,Six-Line Wrasse,Pseudocheilinus hexataenia,real_reef,common,20,76,yes,semi_aggressive,1.023,1.026,24,26,Agile rockwork patroller famed for hunting flatworms and coral-irritating pests.
+wrs_yellow,WYL,Yellow Coris Wrasse,Halichoeres chrysus,real_reef,common,40,151,yes,peaceful,1.023,1.026,24,26,Bright canary reef guardian that sleeps beneath fine sand and clears coral pests.
+wrs_cleaner,WCL,Bluestreak Cleaner Wrasse,Labroides dimidiatus,real_reef,rare,50,189,yes,peaceful,1.023,1.026,24,26,Reef physician operating bustling cleaning stations that soothe and heal tankmates.
+wrs_melanurus,WML,Melanurus Wrasse,Halichoeres melanurus,real_reef,rare,50,189,yes,peaceful,1.023,1.026,24,26,Turquoise-and-coral striped wrasse renowned as the gold standard against coral pests.
+wrs_fairy,WFR,McCosker's Flasher Wrasse,Paracheilinus mccoskeri,real_reef,epic,35,132,yes,peaceful,1.023,1.026,24,26,Peaceful open-water wrasse flaring neon scarlet-and-blue dorsal sails during courtship.
+wrs_leopard,WLP,Blue Star Leopard Wrasse,Macropharyngodon bipartitus,real_reef,epic,55,208,yes,peaceful,1.024,1.026,24,26,Exquisite sand-sleeping reef jewel foraging pods across mature aragonite beds.
+dms_yellowtail,DMY,Yellowtail Damselfish,Chrysiptera parasema,real_reef,common,20,76,yes,semi_aggressive,1.023,1.026,24,26,Vibrant sapphire damselfish with a bright canary tail suited to spirited nano reefs.
+dms_fourstripe,DM4,Four-Stripe Damselfish,Dascyllus melanurus,real_reef,common,20,76,yes,semi_aggressive,1.023,1.026,24,26,Crisp tuxedo-striped damselfish darting briskly among branching corals.
+ant_lyretail,ANL,Lyretail Anthias,Pseudanthias squamipinnis,real_reef,rare,60,227,yes,peaceful,1.024,1.026,24,26,Luminous tangerine shoaling anthias bringing constant sunlit movement to upper water.
+ant_sunburst,ANS,Sunburst Fathead Anthias,Serranocirrhitus latus,real_reef,epic,50,189,yes,peaceful,1.024,1.026,24,26,Deep-reef magenta and lemon-gold anthias that glides gracefully near rock overhangs.
+gob_fire_red,GFR,Red Firefish Goby,Nemateleotris magnifica,real_reef,common,10,38,yes,peaceful,1.023,1.026,24,26,Graceful dartfish flashing a tall crimson dorsal antenna in gentle reef currents.
+gob_diamond,GDM,Diamond Watchman Goby,Valenciennea puellaris,real_reef,rare,40,151,yes,peaceful,1.023,1.026,24,26,Tireless sand-sifting goby decorated with glowing amber diamonds that keeps beds snow-white.
+gob_clown_ylw,GCY,Yellow Clown Goby,Gobiodon okinawae,real_reef,common,10,38,yes,peaceful,1.023,1.026,24,26,Charming miniature canary goby that lounges snugly inside coral branches.
+bln_lawnmower,BLM,Lawnmower Blenny,Salarias fasciatus,real_reef,common,25,95,yes,peaceful,1.023,1.026,24,26,Expressive eyelashed rock-percher leaving cheerful kiss-prints as it grazes film algae.
+bln_tailspot,BTS,Tailspot Blenny,Ecsenius stigmatura,real_reef,rare,15,57,yes,peaceful,1.023,1.026,24,26,Beloved nano blenny peeking from rock holes while steadily nibbling nuisance microalgae.
+crd_pajama,CPJ,Pajama Cardinalfish,Sphaeramia nematoptera,real_reef,common,20,76,yes,peaceful,1.023,1.026,24,26,Whimsical polka-dotted captive-bred cardinalfish hovering calmly in midwater.
+box_longhorn,BLH,Longhorn Cowfish,Lactoria cornuta,real_reef,epic,150,568,with_caution,peaceful,1.023,1.026,24,26,Adorable horned reef glider that hovers like a tiny golden helicopter.
+puf_valentini,PVL,Valentini Saddle Puffer,Canthigaster valentini,real_reef,rare,30,114,with_caution,peaceful,1.023,1.026,24,26,Compact saddle-backed toby puffer brimming with curious personality.
+eel_snowflake,ESN,Snowflake Moray Eel,Echidna nebulosa,real_reef,epic,75,284,with_caution,semi_aggressive,1.023,1.026,24,26,Hardy crustacean-loving reef moray adorned with frosty charcoal snowflake rosettes.
+eel_garden,EGD,Spotted Garden Eel,Heteroconger hassi,real_reef,epic,50,189,yes,peaceful,1.024,1.026,24,26,Shy sand-burrowing reef eel swaying serenely from deep aragonite beds to sip plankton.
+lio_dwarf,LDF,Fuzzy Dwarf Lionfish,Dendrochirus brachypterus,real_reef,epic,50,189,with_caution,predator_caution,1.023,1.026,24,26,Compact ruby-banded dwarf lionfish with fanned pectoral plumes (safe cozy caution in ChillReef).
+pip_bluestripe,PIP,Bluestripe Pipefish,Doryrhamphus excisus,real_reef,rare,25,95,yes,peaceful,1.024,1.026,24,26,Delicate flagtail pipefish gliding upside-down under rock arches in search of copepods.
+shr_fire,SHF,Blood Red Fire Shrimp,Lysmata debelius,real_reef,rare,15,57,yes,peaceful,1.024,1.026,24,26,Velvet-crimson cleaner shrimp dotted with bright white stars that gently heals tankmates.
+shr_coral_banded,SCB,Coral Banded Shrimp,Stenopus hispidus,real_reef,rare,20,76,yes,semi_aggressive,1.024,1.026,24,26,Dramatic candy-striped boxer shrimp patrolling caves for detritus and bristleworms.
+shr_sexy,SHX,Sexy Anemone Shrimp,Thor amboinensis,real_reef,rare,5,19,yes,peaceful,1.024,1.026,24,26,Tiny dancing nano shrimp with upturned white-spotted tail that hosts peacefully in anemones.
+crb_pompom,CPP,Pom-Pom Boxer Crab,Lybia tessellata,real_reef,epic,10,38,yes,peaceful,1.024,1.026,24,26,Enchanting mosaic crab carrying live miniature anemones in each claw like cheer pom-poms.
+crb_emerald,CEM,Emerald Mithrax Crab,Mithraculus sculptus,real_reef,common,10,38,yes,peaceful,1.024,1.026,24,26,Jade-green reef specialist renowned as the premier natural grazer of nuisance bubble algae.
+str_fromia,SFR,Red Fromia Sea Star,Fromia milleporella,real_reef,rare,40,151,yes,peaceful,1.025,1.026,24,26,Vivid crimson micro-biofilm sea star gliding softly over mature live rock and sand.
+snl_nassarius,SNN,Nassarius Sand Snail,Nassarius vibex,real_reef,common,10,38,yes,peaceful,1.024,1.026,23,26,Subterranean reef clean-up crew emerging like tiny periscopes to churn sand and clear waste.
